@@ -11,7 +11,7 @@ FAKE_USERS = ["root", "admin", "ubuntu", "deploy", "test", "oracle"]
 REAL_USER  = "john"
 
 def timestamp(dt):
-    return dt.strftime("%b %d %H:%M:%S")
+    return dt.strftime("%b %d %H:%M:%S %Y")
 
 def generate_brute_force(f, base_time, ip=None, count=8):
     ip = ip or random.choice(FAKE_IPS)
