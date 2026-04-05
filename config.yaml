@@ -1,6 +1,5 @@
 feeds:
-  abuseipdb_key: "PASTE_YOUR_KEY_HERE"
-  threatfox_key: "PASTE_YOUR_KEY_HERE"
+  abuseipdb_key: "e68ac65ec02cd374360b4cbefb1908e4aee88ea52a7161d7b17dcbebe4638d4fd7ba60e05cffc35a"
   fetch_interval_hours: 6
 
 detection:

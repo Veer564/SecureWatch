@@ -1,12 +1,14 @@
 from securewatch.detection.rules.brute_force import check_brute_force
 from securewatch.detection.rules.priv_esc    import check_priv_esc
 from securewatch.detection.rules.after_hours import check_after_hours
+from securewatch.detection.rules.ioc_match   import check_ioc_match
 from securewatch.storage.db import get_connection
 
 RULES = [
     check_brute_force,
     check_priv_esc,
     check_after_hours,
+    check_ioc_match,
 ]
 
 def run_all_rules():
