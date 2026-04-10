@@ -1,14 +1,17 @@
 import click
-from securewatch.storage.db          import init_db
-from securewatch.intel.whitelist      import seed_whitelist
+import yaml
+from securewatch.storage.db             import init_db, get_connection
+from securewatch.intel.whitelist        import seed_whitelist
 from securewatch.ingestion.feed_fetcher import fetch_abuseipdb, fetch_threatfox
 from securewatch.ingestion.normaliser   import store_iocs
 from securewatch.ingestion.log_parser   import parse_log_file
 from securewatch.intel.scorer           import score_iocs
 from securewatch.detection.rule_engine  import run_all_rules, save_alerts
-from securewatch.cli.display            import print_alerts, print_ioc_result
-from securewatch.storage.db             import get_connection
-import yaml
+from securewatch.cli.display            import (
+    print_alerts, print_ioc_result,
+    print_stats,  print_banner,
+)
+from securewatch.cli.exporter           import export_report
 
 def get_config():
     with open("config.yaml", "r") as f:
@@ -16,6 +19,7 @@ def get_config():
 
 @click.group()
 def cli():
+    """SecureWatch — Threat Detection & Intelligence Platform."""
     pass
 
 @cli.command()
@@ -27,7 +31,7 @@ def setup():
 
 @cli.command()
 def fetch():
-    """Fetch latest IOCs from threat intel feeds."""
+    """Fetch latest IOCs from threat intelligence feeds."""
     iocs  = fetch_abuseipdb()
     iocs += fetch_threatfox()
     iocs  = score_iocs(iocs)
@@ -35,8 +39,11 @@ def fetch():
 
 @cli.command()
 @click.argument("logfile", default=None, required=False)
-def run(logfile):
+@click.option("--export", "export_name", default=None,
+              help="Export alerts to JSON and CSV with this filename.")
+def run(logfile, export_name):
     """Parse logs and run all detection rules."""
+    print_banner()
     config  = get_config()
     logfile = logfile or config["logs"]["test_path"]
     init_db()
@@ -45,11 +52,13 @@ def run(logfile):
     alerts = run_all_rules()
     save_alerts(alerts)
     print_alerts(alerts)
+    if export_name:
+        export_report(alerts, export_name)
 
 @cli.command()
 @click.argument("value")
 def check(value):
-    """Check if an IP, domain or hash is a known IOC."""
+    """Check if an IP, domain, or hash is a known malicious IOC."""
     conn   = get_connection()
     cursor = conn.cursor()
     cursor.execute("""
@@ -70,25 +79,58 @@ def check(value):
         print_ioc_result(value, None)
 
 @cli.command()
-def alerts():
-    """Show all saved alerts."""
+@click.option("--export", "export_name", default=None,
+              help="Export alerts to JSON and CSV with this filename.")
+def alerts(export_name):
+    """Show all saved alerts from the database."""
     conn   = get_connection()
     cursor = conn.cursor()
-    cursor.execute("SELECT * FROM alerts ORDER BY timestamp DESC LIMIT 50")
+    cursor.execute("""
+        SELECT timestamp, rule_name, description,
+               source_ip, username, severity
+        FROM alerts
+        ORDER BY timestamp DESC
+        LIMIT 50
+    """)
     rows = cursor.fetchall()
     conn.close()
+
     formatted = [
         {
-            "rule_name":   r[2],
-            "severity":    r[6],
-            "description": r[3],
-            "source_ip":   r[4],
-            "username":    r[5],
-            "timestamp":   r[1],
+            "timestamp":   r[0],
+            "rule_name":   r[1],
+            "description": r[2],
+            "source_ip":   r[3],
+            "username":    r[4],
+            "severity":    r[5],
         }
         for r in rows
     ]
     print_alerts(formatted)
+    if export_name:
+        export_report(formatted, export_name)
+
+@cli.command()
+def stats():
+    """Show database statistics."""
+    conn   = get_connection()
+    cursor = conn.cursor()
+
+    def count(table, where=""):
+        cursor.execute(f"SELECT COUNT(*) FROM {table} {where}")
+        return cursor.fetchone()[0]
+
+    data = {
+        "events":    count("events"),
+        "alerts":    count("alerts"),
+        "iocs":      count("iocs"),
+        "whitelist": count("whitelist"),
+        "critical":  count("alerts", "WHERE severity='CRITICAL'"),
+        "high":      count("alerts", "WHERE severity='HIGH'"),
+        "medium":    count("alerts", "WHERE severity='MEDIUM'"),
+    }
+    conn.close()
+    print_stats(data)
 
 if __name__ == "__main__":
     cli()
