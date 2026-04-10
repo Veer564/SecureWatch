@@ -5,4 +5,7 @@ __pycache__/
 *.sqlite
 .env
 data/exports/
+data/securewatch.pid
+data/daemon.log
 .DS_Store
+config.yaml
