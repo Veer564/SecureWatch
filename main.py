@@ -6,6 +6,9 @@ from securewatch.ingestion.feed_fetcher import fetch_abuseipdb, fetch_threatfox
 from securewatch.ingestion.normaliser   import store_iocs
 from securewatch.ingestion.log_parser   import parse_log_file
 from securewatch.intel.scorer           import score_iocs
+from securewatch.intel.stix_export      import generate_stix_bundle
+from securewatch.intel.scheduler        import start_scheduler
+from securewatch.cli.daemon             import start_daemon, stop_daemon, daemon_status
 from securewatch.detection.rule_engine  import run_all_rules, save_alerts
 from securewatch.cli.display            import (
     print_alerts, print_ioc_result,
@@ -40,8 +43,10 @@ def fetch():
 @cli.command()
 @click.argument("logfile", default=None, required=False)
 @click.option("--export", "export_name", default=None,
-              help="Export alerts to JSON and CSV with this filename.")
-def run(logfile, export_name):
+              help="Export alerts to JSON and CSV.")
+@click.option("--stix", is_flag=True, default=False,
+              help="Also export IOCs as STIX2 bundle.")
+def run(logfile, export_name, stix):
     """Parse logs and run all detection rules."""
     print_banner()
     config  = get_config()
@@ -54,6 +59,8 @@ def run(logfile, export_name):
     print_alerts(alerts)
     if export_name:
         export_report(alerts, export_name)
+    if stix:
+        generate_stix_bundle()
 
 @cli.command()
 @click.argument("value")
@@ -67,7 +74,6 @@ def check(value):
     """, (value,))
     result = cursor.fetchone()
     conn.close()
-
     if result:
         print_ioc_result(value, {
             "source":     result[0],
@@ -80,7 +86,7 @@ def check(value):
 
 @cli.command()
 @click.option("--export", "export_name", default=None,
-              help="Export alerts to JSON and CSV with this filename.")
+              help="Export alerts to JSON and CSV.")
 def alerts(export_name):
     """Show all saved alerts from the database."""
     conn   = get_connection()
@@ -94,7 +100,6 @@ def alerts(export_name):
     """)
     rows = cursor.fetchall()
     conn.close()
-
     formatted = [
         {
             "timestamp":   r[0],
@@ -131,6 +136,31 @@ def stats():
     }
     conn.close()
     print_stats(data)
+
+@cli.command("export-stix")
+def export_stix():
+    """Export IOC database as a STIX2 bundle."""
+    generate_stix_bundle()
+
+@cli.command()
+def schedule():
+    """Start scheduled feed fetching (runs forever, Ctrl+C to stop)."""
+    start_scheduler()
+
+@cli.command("daemon-start")
+def daemon_start():
+    """Start SecureWatch as a background daemon."""
+    start_daemon()
+
+@cli.command("daemon-stop")
+def daemon_stop():
+    """Stop the background daemon."""
+    stop_daemon()
+
+@cli.command("daemon-status")
+def daemon_status_cmd():
+    """Check if the daemon is running."""
+    daemon_status()
 
 if __name__ == "__main__":
     cli()
