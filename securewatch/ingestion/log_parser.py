@@ -6,7 +6,7 @@ from securewatch.storage.db import get_connection
 # Regex patterns for different log event types
 PATTERNS = {
     "failed_login": re.compile(
-        r"(\w+\s+\d+\s[\d:]+).*Failed password for (\S+) from ([\d.]+)"
+        r"(\w+\s+\d+\s[\d:]+).*Failed password for (?:invalid user )?(\S+) from ([\d.]+)"
     ),
     "successful_login": re.compile(
         r"(\w+\s+\d+\s[\d:]+).*Accepted password for (\S+) from ([\d.]+)"

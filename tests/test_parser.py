@@ -26,3 +26,11 @@ def test_unrecognised_line_returns_none():
     line = "Dec 01 14:00:00 macbook kernel: Some random kernel message"
     result = parse_line(line)
     assert result is None
+    
+def test_failed_login_invalid_user_detected():
+    line = "Dec 01 14:05:00 web01 sshd[1234]: Failed password for invalid user admin from 203.0.113.50 port 54321 ssh2"
+    result = parse_line(line)
+    assert result is not None
+    assert result["event_type"] == "failed_login"
+    assert result["source_ip"] == "203.0.113.50"
+    assert result["username"] == "admin"
