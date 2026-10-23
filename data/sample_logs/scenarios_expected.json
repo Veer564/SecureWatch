@@ -1,0 +1,263 @@
+{
+  "log": "scenarios.log",
+  "lines": 966,
+  "iocs": [
+    {
+      "ioc_type": "ip",
+      "value": "203.0.113.99",
+      "source": "AbuseIPDB (simulated)",
+      "confidence": 95.0,
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-10-20",
+      "tags": "blacklist"
+    }
+  ],
+  "checks": [
+    {
+      "id": "S1",
+      "title": "Brute force: 8 failures in 42 s from one IP",
+      "expect": "alert",
+      "rule": "brute_force",
+      "ips": [
+        "198.51.100.10"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S2",
+      "title": "Failures followed by a success from the same IP",
+      "expect": "alert",
+      "rule": "failed_then_success",
+      "ips": [
+        "198.51.100.10"
+      ],
+      "users": [],
+      "known_gap": true,
+      "note": "No rule correlates failures with a later success yet."
+    },
+    {
+      "id": "S3",
+      "title": "Only 4 failures in 36 s (below threshold of 5)",
+      "expect": "no_alert",
+      "rule": null,
+      "ips": [
+        "198.51.100.20"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S4",
+      "title": "Normal user mistypes a password twice, then logs in",
+      "expect": "no_alert",
+      "rule": null,
+      "ips": [
+        "10.0.0.15"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S5",
+      "title": "Low-and-slow guessing: 12 failures, one per minute",
+      "expect": "alert",
+      "rule": "brute_force",
+      "ips": [
+        "198.51.100.30"
+      ],
+      "users": [],
+      "known_gap": true,
+      "note": "Evades the 60-second window; needs a longer-window rule."
+    },
+    {
+      "id": "S6-11",
+      "title": "Parallel brute force from 203.0.113.11",
+      "expect": "alert",
+      "rule": "brute_force",
+      "ips": [
+        "203.0.113.11"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S6-12",
+      "title": "Parallel brute force from 203.0.113.12",
+      "expect": "alert",
+      "rule": "brute_force",
+      "ips": [
+        "203.0.113.12"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S6-13",
+      "title": "Parallel brute force from 203.0.113.13",
+      "expect": "alert",
+      "rule": "brute_force",
+      "ips": [
+        "203.0.113.13"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S7",
+      "title": "Single login attempt from an IP on the threat feed",
+      "expect": "alert",
+      "rule": "ioc_match",
+      "ips": [
+        "203.0.113.99"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S8",
+      "title": "Whitelisted gateway has 6 failures in 25 s",
+      "expect": "no_alert",
+      "rule": null,
+      "ips": [
+        "192.168.1.1"
+      ],
+      "users": [],
+      "known_gap": true,
+      "note": "brute_force does not consult the whitelist."
+    },
+    {
+      "id": "S9",
+      "title": "Allowed user (veer) runs sudo",
+      "expect": "no_alert",
+      "rule": "priv_esc",
+      "ips": [],
+      "users": [
+        "veer"
+      ],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S10",
+      "title": "Unauthorised user (guest) opens a root shell",
+      "expect": "alert",
+      "rule": "priv_esc",
+      "ips": [],
+      "users": [
+        "guest"
+      ],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S11",
+      "title": "Legitimate admin (deploy) not in the hardcoded allowlist",
+      "expect": "no_alert",
+      "rule": "priv_esc",
+      "ips": [],
+      "users": [
+        "deploy"
+      ],
+      "known_gap": true,
+      "note": "Allowlist is hardcoded in priv_esc.py."
+    },
+    {
+      "id": "S12",
+      "title": "Login at 02:47",
+      "expect": "alert",
+      "rule": "after_hours",
+      "ips": [
+        "10.0.0.20"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S13a",
+      "title": "Login at 04:59:30 (inside the 00:00-05:00 window)",
+      "expect": "alert",
+      "rule": "after_hours",
+      "ips": [
+        "10.0.0.21"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S13b",
+      "title": "Login at 05:00:00 (outside the window)",
+      "expect": "no_alert",
+      "rule": "after_hours",
+      "ips": [
+        "10.0.0.22"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    },
+    {
+      "id": "S14",
+      "title": "Brute force using 'Failed password for invalid user ...'",
+      "expect": "alert",
+      "rule": "brute_force",
+      "ips": [
+        "203.0.113.50"
+      ],
+      "users": [],
+      "known_gap": true,
+      "note": "The parser regex does not match 'invalid user' lines."
+    },
+    {
+      "id": "S15",
+      "title": "300 normal business-hours logins from 31 internal IPs",
+      "expect": "no_alert",
+      "rule": null,
+      "ips": [
+        "10.0.0.30",
+        "10.0.0.31",
+        "10.0.0.32",
+        "10.0.0.33",
+        "10.0.0.34",
+        "10.0.0.35",
+        "10.0.0.36",
+        "10.0.0.37",
+        "10.0.0.38",
+        "10.0.0.39",
+        "10.0.0.40",
+        "10.0.0.41",
+        "10.0.0.42",
+        "10.0.0.43",
+        "10.0.0.44",
+        "10.0.0.45",
+        "10.0.0.46",
+        "10.0.0.47",
+        "10.0.0.48",
+        "10.0.0.49",
+        "10.0.0.50",
+        "10.0.0.51",
+        "10.0.0.52",
+        "10.0.0.53",
+        "10.0.0.54",
+        "10.0.0.55",
+        "10.0.0.56",
+        "10.0.0.57",
+        "10.0.0.58",
+        "10.0.0.59",
+        "10.0.0.60"
+      ],
+      "users": [],
+      "known_gap": false,
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,966 @@
+Oct 22 00:01:21 web01 systemd[1]: Started Session 8981 of user john.
+Oct 22 00:02:53 web01 sshd[9376]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 00:07:53 web01 sshd[5691]: pam_unix(sshd:session): session closed for user john
+Oct 22 00:11:14 web01 sshd[9854]: pam_unix(sshd:session): session closed for user john
+Oct 22 00:13:20 web01 kernel: [ 1443.123456] audit: type=1400 audit(1443.001:77): apparmor="ALLOWED"
+Oct 22 00:19:31 web01 sshd[1267]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 00:20:59 web01 sshd[7670]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 00:22:49 web01 sshd[4974]: pam_unix(sshd:session): session closed for user john
+Oct 22 00:22:58 web01 CRON[5685]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 00:24:45 web01 CRON[3900]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 00:26:35 web01 sshd[2381]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 00:31:07 web01 CRON[5233]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 00:32:44 web01 sshd[3180]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 00:48:50 web01 sshd[2523]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 00:49:25 web01 systemd[1]: Started Session 5854 of user john.
+Oct 22 00:50:55 web01 systemd[1]: Started Session 2433 of user john.
+Oct 22 00:50:56 web01 sshd[1618]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 00:53:37 web01 sshd[2860]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 00:56:18 web01 sshd[6946]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 00:59:20 web01 sshd[6135]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 01:02:32 web01 sshd[2592]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 01:02:55 web01 sshd[5354]: pam_unix(sshd:session): session closed for user john
+Oct 22 01:05:50 web01 systemd[1]: Started Session 3425 of user john.
+Oct 22 01:06:09 web01 kernel: [ 1094.123456] audit: type=1400 audit(1094.001:77): apparmor="ALLOWED"
+Oct 22 01:08:32 web01 sshd[4795]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 01:08:55 web01 CRON[9145]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 01:10:44 web01 kernel: [ 1076.123456] audit: type=1400 audit(1076.001:77): apparmor="ALLOWED"
+Oct 22 01:10:53 web01 sshd[5810]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 01:10:59 web01 systemd[1]: Started Session 2274 of user john.
+Oct 22 01:10:59 web01 sshd[3843]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 01:13:31 web01 sshd[9184]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 01:13:34 web01 sshd[7124]: pam_unix(sshd:session): session closed for user john
+Oct 22 01:13:39 web01 sshd[3862]: pam_unix(sshd:session): session closed for user john
+Oct 22 01:14:36 web01 sshd[7716]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 01:16:36 web01 sshd[5912]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 01:16:50 web01 sshd[8920]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 01:17:07 web01 sshd[9087]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 01:17:42 web01 CRON[6593]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 01:20:30 web01 systemd[1]: Started Session 1115 of user john.
+Oct 22 01:23:49 web01 sshd[3372]: pam_unix(sshd:session): session closed for user john
+Oct 22 01:25:03 web01 kernel: [ 6546.123456] audit: type=1400 audit(6546.001:77): apparmor="ALLOWED"
+Oct 22 01:25:11 web01 sshd[5601]: pam_unix(sshd:session): session closed for user john
+Oct 22 01:26:39 web01 sshd[6393]: pam_unix(sshd:session): session closed for user john
+Oct 22 01:26:50 web01 sshd[6941]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 01:35:23 web01 sshd[8508]: pam_unix(sshd:session): session closed for user john
+Oct 22 01:39:06 web01 kernel: [ 2993.123456] audit: type=1400 audit(2993.001:77): apparmor="ALLOWED"
+Oct 22 01:39:15 web01 systemd[1]: Started Session 4651 of user john.
+Oct 22 01:40:36 web01 sshd[2746]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 01:41:00 web01 sshd[6289]: pam_unix(sshd:session): session closed for user john
+Oct 22 01:45:28 web01 sshd[7015]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 01:45:48 web01 kernel: [ 7683.123456] audit: type=1400 audit(7683.001:77): apparmor="ALLOWED"
+Oct 22 01:46:43 web01 kernel: [ 5866.123456] audit: type=1400 audit(5866.001:77): apparmor="ALLOWED"
+Oct 22 01:47:29 web01 sshd[3698]: pam_unix(sshd:session): session closed for user john
+Oct 22 01:49:01 web01 systemd[1]: Started Session 2094 of user john.
+Oct 22 01:49:41 web01 kernel: [ 8424.123456] audit: type=1400 audit(8424.001:77): apparmor="ALLOWED"
+Oct 22 01:49:49 web01 sshd[3986]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 01:52:38 web01 kernel: [ 2632.123456] audit: type=1400 audit(2632.001:77): apparmor="ALLOWED"
+Oct 22 01:52:43 web01 systemd[1]: Started Session 6498 of user john.
+Oct 22 01:56:54 web01 sshd[1775]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 01:57:20 web01 CRON[2807]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 01:59:31 web01 kernel: [ 2738.123456] audit: type=1400 audit(2738.001:77): apparmor="ALLOWED"
+Oct 22 01:59:58 web01 sshd[4972]: pam_unix(sshd:session): session closed for user john
+Oct 22 02:00:43 web01 sshd[3544]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 02:04:51 web01 sshd[6589]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 02:07:22 web01 sshd[5009]: pam_unix(sshd:session): session closed for user john
+Oct 22 02:11:39 web01 sshd[7431]: pam_unix(sshd:session): session closed for user john
+Oct 22 02:12:08 web01 sshd[5442]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 02:14:18 web01 systemd[1]: Started Session 7536 of user john.
+Oct 22 02:20:24 web01 kernel: [ 5895.123456] audit: type=1400 audit(5895.001:77): apparmor="ALLOWED"
+Oct 22 02:21:00 web01 sshd[5091]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 02:26:21 web01 sshd[7499]: pam_unix(sshd:session): session closed for user john
+Oct 22 02:29:37 web01 sshd[3431]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 02:32:39 web01 kernel: [ 8276.123456] audit: type=1400 audit(8276.001:77): apparmor="ALLOWED"
+Oct 22 02:35:58 web01 kernel: [ 9197.123456] audit: type=1400 audit(9197.001:77): apparmor="ALLOWED"
+Oct 22 02:40:39 web01 kernel: [ 9099.123456] audit: type=1400 audit(9099.001:77): apparmor="ALLOWED"
+Oct 22 02:41:30 web01 systemd[1]: Started Session 3486 of user john.
+Oct 22 02:42:13 web01 kernel: [ 2159.123456] audit: type=1400 audit(2159.001:77): apparmor="ALLOWED"
+Oct 22 02:47:00 web01 sshd[5619]: Accepted password for john from 10.0.0.20 port 40134 ssh2
+Oct 22 02:48:28 web01 sshd[7443]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 02:50:50 web01 kernel: [ 4802.123456] audit: type=1400 audit(4802.001:77): apparmor="ALLOWED"
+Oct 22 02:53:39 web01 CRON[1811]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 02:54:48 web01 systemd[1]: Started Session 8442 of user john.
+Oct 22 02:58:12 web01 sshd[2311]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 03:02:53 web01 kernel: [ 3000.123456] audit: type=1400 audit(3000.001:77): apparmor="ALLOWED"
+Oct 22 03:03:31 web01 sshd[4455]: pam_unix(sshd:session): session closed for user john
+Oct 22 03:03:38 web01 sshd[5397]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 03:07:25 web01 systemd[1]: Started Session 9873 of user john.
+Oct 22 03:08:30 web01 CRON[5512]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 03:09:31 web01 kernel: [ 9781.123456] audit: type=1400 audit(9781.001:77): apparmor="ALLOWED"
+Oct 22 03:09:58 web01 CRON[3185]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 03:12:50 web01 CRON[1824]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 03:21:34 web01 sshd[6503]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 03:23:22 web01 sshd[9562]: pam_unix(sshd:session): session closed for user john
+Oct 22 03:31:08 web01 sshd[8020]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 03:33:22 web01 sshd[2266]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 03:37:36 web01 sshd[8572]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 03:41:51 web01 kernel: [ 3467.123456] audit: type=1400 audit(3467.001:77): apparmor="ALLOWED"
+Oct 22 03:42:11 web01 CRON[7907]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 03:42:46 web01 CRON[2072]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 03:44:18 web01 CRON[6906]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 03:45:05 web01 kernel: [ 6221.123456] audit: type=1400 audit(6221.001:77): apparmor="ALLOWED"
+Oct 22 03:45:08 web01 sshd[2436]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 03:47:54 web01 sshd[8786]: pam_unix(sshd:session): session closed for user john
+Oct 22 03:48:10 web01 sshd[7507]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 03:50:46 web01 kernel: [ 6352.123456] audit: type=1400 audit(6352.001:77): apparmor="ALLOWED"
+Oct 22 03:50:53 web01 kernel: [ 2137.123456] audit: type=1400 audit(2137.001:77): apparmor="ALLOWED"
+Oct 22 03:56:51 web01 sshd[7859]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 03:58:59 web01 sshd[1219]: pam_unix(sshd:session): session closed for user john
+Oct 22 03:59:44 web01 sshd[4196]: pam_unix(sshd:session): session closed for user john
+Oct 22 04:01:15 web01 CRON[4665]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 04:15:45 web01 systemd[1]: Started Session 2517 of user john.
+Oct 22 04:16:06 web01 CRON[4911]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 04:16:53 web01 sshd[5963]: pam_unix(sshd:session): session closed for user john
+Oct 22 04:19:46 web01 kernel: [ 5130.123456] audit: type=1400 audit(5130.001:77): apparmor="ALLOWED"
+Oct 22 04:21:14 web01 sshd[1929]: pam_unix(sshd:session): session closed for user john
+Oct 22 04:24:47 web01 CRON[6094]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 04:26:25 web01 sshd[1766]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 04:27:50 web01 kernel: [ 7088.123456] audit: type=1400 audit(7088.001:77): apparmor="ALLOWED"
+Oct 22 04:28:00 web01 sshd[5692]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 04:33:49 web01 CRON[6862]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 04:37:39 web01 CRON[4463]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 04:37:56 web01 kernel: [ 9821.123456] audit: type=1400 audit(9821.001:77): apparmor="ALLOWED"
+Oct 22 04:40:47 web01 sshd[9203]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 04:42:37 web01 kernel: [ 7821.123456] audit: type=1400 audit(7821.001:77): apparmor="ALLOWED"
+Oct 22 04:44:14 web01 systemd[1]: Started Session 3265 of user john.
+Oct 22 04:45:15 web01 kernel: [ 5512.123456] audit: type=1400 audit(5512.001:77): apparmor="ALLOWED"
+Oct 22 04:51:07 web01 kernel: [ 3687.123456] audit: type=1400 audit(3687.001:77): apparmor="ALLOWED"
+Oct 22 04:53:16 web01 CRON[7946]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 04:57:40 web01 CRON[4917]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 04:59:30 web01 sshd[3386]: Accepted password for john from 10.0.0.21 port 53728 ssh2
+Oct 22 05:00:00 web01 sshd[9758]: Accepted password for john from 10.0.0.22 port 52099 ssh2
+Oct 22 05:00:59 web01 sshd[3689]: pam_unix(sshd:session): session closed for user john
+Oct 22 05:02:17 web01 sshd[2629]: pam_unix(sshd:session): session closed for user john
+Oct 22 05:03:55 web01 sshd[1744]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 05:05:01 web01 systemd[1]: Started Session 4448 of user john.
+Oct 22 05:06:15 web01 sshd[5109]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 05:07:41 web01 kernel: [ 6625.123456] audit: type=1400 audit(6625.001:77): apparmor="ALLOWED"
+Oct 22 05:09:35 web01 kernel: [ 7239.123456] audit: type=1400 audit(7239.001:77): apparmor="ALLOWED"
+Oct 22 05:10:22 web01 sshd[4056]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 05:18:07 web01 kernel: [ 4591.123456] audit: type=1400 audit(4591.001:77): apparmor="ALLOWED"
+Oct 22 05:20:43 web01 sshd[8422]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 05:21:22 web01 sshd[8881]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 05:23:27 web01 CRON[7700]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 05:24:05 web01 CRON[1835]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 05:25:33 web01 CRON[1005]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 05:33:31 web01 sshd[8055]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 05:33:49 web01 systemd[1]: Started Session 3877 of user john.
+Oct 22 05:34:10 web01 sshd[4866]: pam_unix(sshd:session): session closed for user john
+Oct 22 05:34:17 web01 sshd[5298]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 05:36:34 web01 CRON[9303]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 05:38:25 web01 sshd[1588]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 05:42:05 web01 kernel: [ 1081.123456] audit: type=1400 audit(1081.001:77): apparmor="ALLOWED"
+Oct 22 05:45:28 web01 sshd[3370]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 05:52:01 web01 sshd[7369]: pam_unix(sshd:session): session closed for user john
+Oct 22 05:52:23 web01 sshd[8663]: pam_unix(sshd:session): session closed for user john
+Oct 22 05:55:15 web01 kernel: [ 6332.123456] audit: type=1400 audit(6332.001:77): apparmor="ALLOWED"
+Oct 22 05:56:04 web01 sshd[7514]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 06:02:44 web01 sshd[5279]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 06:03:11 web01 sshd[3039]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 06:09:42 web01 kernel: [ 1820.123456] audit: type=1400 audit(1820.001:77): apparmor="ALLOWED"
+Oct 22 06:09:51 web01 sshd[4781]: pam_unix(sshd:session): session closed for user john
+Oct 22 06:13:12 web01 CRON[3960]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 06:17:34 web01 systemd[1]: Started Session 8263 of user john.
+Oct 22 06:17:36 web01 systemd[1]: Started Session 3262 of user john.
+Oct 22 06:26:31 web01 sshd[8211]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 06:31:17 web01 kernel: [ 9859.123456] audit: type=1400 audit(9859.001:77): apparmor="ALLOWED"
+Oct 22 06:32:42 web01 CRON[4694]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 06:34:53 web01 systemd[1]: Started Session 3388 of user john.
+Oct 22 06:35:47 web01 CRON[4625]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 06:36:50 web01 systemd[1]: Started Session 8821 of user john.
+Oct 22 06:37:03 web01 systemd[1]: Started Session 6904 of user john.
+Oct 22 06:38:05 web01 CRON[9117]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 06:43:47 web01 kernel: [ 8229.123456] audit: type=1400 audit(8229.001:77): apparmor="ALLOWED"
+Oct 22 06:45:13 web01 sshd[8448]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 06:49:27 web01 sshd[2621]: pam_unix(sshd:session): session closed for user john
+Oct 22 06:49:58 web01 kernel: [ 2411.123456] audit: type=1400 audit(2411.001:77): apparmor="ALLOWED"
+Oct 22 06:50:40 web01 sshd[1251]: pam_unix(sshd:session): session closed for user john
+Oct 22 06:55:55 web01 sshd[8967]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 07:03:23 web01 CRON[1248]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 07:04:38 web01 kernel: [ 2606.123456] audit: type=1400 audit(2606.001:77): apparmor="ALLOWED"
+Oct 22 07:06:26 web01 kernel: [ 9206.123456] audit: type=1400 audit(9206.001:77): apparmor="ALLOWED"
+Oct 22 07:07:13 web01 sshd[1680]: pam_unix(sshd:session): session closed for user john
+Oct 22 07:12:37 web01 sshd[4877]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 07:14:22 web01 systemd[1]: Started Session 6341 of user john.
+Oct 22 07:15:38 web01 sshd[2018]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 07:20:12 web01 sshd[2785]: pam_unix(sshd:session): session closed for user john
+Oct 22 07:21:47 web01 kernel: [ 3930.123456] audit: type=1400 audit(3930.001:77): apparmor="ALLOWED"
+Oct 22 07:22:56 web01 sshd[7461]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 07:23:08 web01 sshd[7050]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 07:24:54 web01 sshd[3121]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 07:30:07 web01 sshd[6997]: pam_unix(sshd:session): session closed for user john
+Oct 22 07:37:59 web01 kernel: [ 1530.123456] audit: type=1400 audit(1530.001:77): apparmor="ALLOWED"
+Oct 22 07:43:07 web01 CRON[6219]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 07:43:21 web01 sshd[2095]: pam_unix(sshd:session): session closed for user john
+Oct 22 07:43:24 web01 sshd[4627]: pam_unix(sshd:session): session closed for user john
+Oct 22 07:43:47 web01 sshd[2396]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 07:45:01 web01 systemd[1]: Started Session 1781 of user john.
+Oct 22 07:46:14 web01 systemd[1]: Started Session 1632 of user john.
+Oct 22 07:52:12 web01 sshd[2903]: pam_unix(sshd:session): session closed for user john
+Oct 22 07:54:25 web01 kernel: [ 2600.123456] audit: type=1400 audit(2600.001:77): apparmor="ALLOWED"
+Oct 22 07:55:37 web01 kernel: [ 3522.123456] audit: type=1400 audit(3522.001:77): apparmor="ALLOWED"
+Oct 22 07:55:39 web01 sshd[2243]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 08:00:20 web01 sshd[1678]: pam_unix(sshd:session): session closed for user john
+Oct 22 08:01:16 web01 sshd[8107]: pam_unix(sshd:session): session closed for user john
+Oct 22 08:01:35 web01 systemd[1]: Started Session 1013 of user john.
+Oct 22 08:01:53 web01 sshd[8601]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 08:04:02 web01 systemd[1]: Started Session 9335 of user john.
+Oct 22 08:07:15 web01 kernel: [ 9407.123456] audit: type=1400 audit(9407.001:77): apparmor="ALLOWED"
+Oct 22 08:08:16 web01 CRON[8794]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 08:09:12 web01 sshd[9322]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 08:11:01 web01 kernel: [ 6757.123456] audit: type=1400 audit(6757.001:77): apparmor="ALLOWED"
+Oct 22 08:11:13 web01 systemd[1]: Started Session 4148 of user john.
+Oct 22 08:14:50 web01 sshd[5776]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 08:15:03 web01 CRON[2756]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 08:15:16 web01 sshd[2496]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 08:15:59 web01 systemd[1]: Started Session 2598 of user john.
+Oct 22 08:17:27 web01 systemd[1]: Started Session 1692 of user john.
+Oct 22 08:18:23 web01 kernel: [ 7158.123456] audit: type=1400 audit(7158.001:77): apparmor="ALLOWED"
+Oct 22 08:21:09 web01 kernel: [ 3742.123456] audit: type=1400 audit(3742.001:77): apparmor="ALLOWED"
+Oct 22 08:22:03 web01 sshd[1455]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 08:22:12 web01 sshd[8319]: pam_unix(sshd:session): session closed for user john
+Oct 22 08:22:36 web01 sshd[9653]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 08:23:12 web01 kernel: [ 7614.123456] audit: type=1400 audit(7614.001:77): apparmor="ALLOWED"
+Oct 22 08:24:07 web01 kernel: [ 8885.123456] audit: type=1400 audit(8885.001:77): apparmor="ALLOWED"
+Oct 22 08:24:17 web01 CRON[9192]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 08:25:18 web01 sshd[2831]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 08:31:06 web01 kernel: [ 8474.123456] audit: type=1400 audit(8474.001:77): apparmor="ALLOWED"
+Oct 22 08:33:05 web01 kernel: [ 7946.123456] audit: type=1400 audit(7946.001:77): apparmor="ALLOWED"
+Oct 22 08:35:52 web01 CRON[1318]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 08:41:06 web01 systemd[1]: Started Session 9696 of user john.
+Oct 22 08:45:11 web01 CRON[5335]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 08:48:08 web01 kernel: [ 5629.123456] audit: type=1400 audit(5629.001:77): apparmor="ALLOWED"
+Oct 22 08:48:12 web01 kernel: [ 8078.123456] audit: type=1400 audit(8078.001:77): apparmor="ALLOWED"
+Oct 22 08:50:40 web01 sshd[3085]: pam_unix(sshd:session): session closed for user john
+Oct 22 08:53:02 web01 kernel: [ 4293.123456] audit: type=1400 audit(4293.001:77): apparmor="ALLOWED"
+Oct 22 08:54:51 web01 sshd[9191]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 09:00:22 web01 sshd[9052]: Accepted password for maria from 10.0.0.33 port 46046 ssh2
+Oct 22 09:01:03 web01 sshd[6815]: Accepted password for john from 10.0.0.48 port 49952 ssh2
+Oct 22 09:01:07 web01 sshd[3651]: Accepted password for john from 10.0.0.49 port 51300 ssh2
+Oct 22 09:01:12 web01 sshd[7881]: Accepted password for maria from 10.0.0.58 port 42657 ssh2
+Oct 22 09:01:39 web01 sshd[6414]: Accepted password for john from 10.0.0.51 port 43079 ssh2
+Oct 22 09:05:52 web01 sshd[6319]: Accepted password for ravi from 10.0.0.58 port 44600 ssh2
+Oct 22 09:06:00 web01 sshd[9791]: Accepted password for ravi from 10.0.0.34 port 43324 ssh2
+Oct 22 09:07:19 web01 kernel: [ 3735.123456] audit: type=1400 audit(3735.001:77): apparmor="ALLOWED"
+Oct 22 09:09:16 web01 sshd[7630]: Accepted password for ravi from 10.0.0.53 port 40180 ssh2
+Oct 22 09:09:32 web01 sshd[6761]: pam_unix(sshd:session): session closed for user john
+Oct 22 09:12:04 web01 sshd[6099]: pam_unix(sshd:session): session closed for user john
+Oct 22 09:12:07 web01 sshd[6061]: pam_unix(sshd:session): session closed for user john
+Oct 22 09:14:09 web01 sshd[8081]: Accepted password for maria from 10.0.0.49 port 53686 ssh2
+Oct 22 09:17:03 web01 sshd[6440]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 09:19:15 web01 sshd[8145]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 09:19:42 web01 sshd[7125]: Accepted password for ravi from 10.0.0.42 port 50869 ssh2
+Oct 22 09:21:05 web01 sshd[3995]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 09:21:05 web01 kernel: [ 4068.123456] audit: type=1400 audit(4068.001:77): apparmor="ALLOWED"
+Oct 22 09:22:25 web01 sshd[3165]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 09:23:13 web01 sshd[8013]: Accepted password for maria from 10.0.0.38 port 57856 ssh2
+Oct 22 09:24:54 web01 sshd[8622]: Accepted password for maria from 10.0.0.53 port 42637 ssh2
+Oct 22 09:25:01 web01 sshd[4814]: Accepted password for maria from 10.0.0.39 port 42768 ssh2
+Oct 22 09:27:33 web01 sshd[8683]: Accepted password for john from 10.0.0.41 port 41576 ssh2
+Oct 22 09:31:17 web01 sshd[6900]: Accepted password for ravi from 10.0.0.60 port 44124 ssh2
+Oct 22 09:31:20 web01 sshd[4103]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 09:31:43 web01 sshd[5947]: Accepted password for maria from 10.0.0.42 port 44610 ssh2
+Oct 22 09:38:03 web01 sshd[7479]: pam_unix(sshd:session): session closed for user john
+Oct 22 09:39:40 web01 sshd[2269]: Accepted password for ravi from 10.0.0.36 port 59651 ssh2
+Oct 22 09:40:08 web01 sshd[6140]: Accepted password for john from 10.0.0.59 port 56760 ssh2
+Oct 22 09:41:45 web01 sshd[3096]: Accepted password for maria from 10.0.0.60 port 48250 ssh2
+Oct 22 09:45:30 web01 sshd[9872]: Accepted password for john from 10.0.0.41 port 54625 ssh2
+Oct 22 09:45:34 web01 kernel: [ 6308.123456] audit: type=1400 audit(6308.001:77): apparmor="ALLOWED"
+Oct 22 09:46:22 web01 kernel: [ 6782.123456] audit: type=1400 audit(6782.001:77): apparmor="ALLOWED"
+Oct 22 09:47:37 web01 sshd[2897]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 09:48:32 web01 systemd[1]: Started Session 8518 of user john.
+Oct 22 09:48:57 web01 sshd[6334]: Accepted password for john from 10.0.0.44 port 56565 ssh2
+Oct 22 09:49:51 web01 sshd[3319]: Accepted password for john from 10.0.0.35 port 55515 ssh2
+Oct 22 09:50:32 web01 sshd[7161]: Accepted password for ravi from 10.0.0.49 port 44818 ssh2
+Oct 22 09:51:09 web01 sshd[7176]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 09:51:48 web01 sshd[9998]: Accepted password for ravi from 10.0.0.42 port 46666 ssh2
+Oct 22 09:51:59 web01 sshd[3479]: Accepted password for ravi from 10.0.0.39 port 59898 ssh2
+Oct 22 09:53:09 web01 sshd[3408]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 09:54:04 web01 sshd[2795]: Accepted password for ravi from 10.0.0.53 port 46347 ssh2
+Oct 22 09:55:06 web01 sshd[9106]: pam_unix(sshd:session): session closed for user john
+Oct 22 09:56:18 web01 sshd[1825]: Accepted password for john from 10.0.0.33 port 46211 ssh2
+Oct 22 09:56:35 web01 sshd[6311]: Accepted password for ravi from 10.0.0.31 port 43857 ssh2
+Oct 22 09:58:16 web01 kernel: [ 9990.123456] audit: type=1400 audit(9990.001:77): apparmor="ALLOWED"
+Oct 22 10:00:21 web01 sshd[8920]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 10:00:30 web01 sshd[8344]: Accepted password for john from 10.0.0.56 port 52251 ssh2
+Oct 22 10:00:57 web01 sshd[5975]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 10:03:48 web01 sshd[7190]: Accepted password for ravi from 10.0.0.58 port 44462 ssh2
+Oct 22 10:03:59 web01 sshd[8386]: Accepted password for ravi from 10.0.0.43 port 44540 ssh2
+Oct 22 10:04:40 web01 sshd[5419]: Accepted password for john from 10.0.0.57 port 53171 ssh2
+Oct 22 10:07:54 web01 sshd[8870]: Accepted password for maria from 10.0.0.44 port 55854 ssh2
+Oct 22 10:12:24 web01 sshd[5949]: Accepted password for john from 10.0.0.34 port 49745 ssh2
+Oct 22 10:13:02 web01 sshd[8501]: Accepted password for ravi from 10.0.0.50 port 45698 ssh2
+Oct 22 10:14:01 web01 systemd[1]: Started Session 8526 of user john.
+Oct 22 10:14:12 web01 sshd[9944]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 10:16:17 web01 sshd[3974]: Accepted password for john from 10.0.0.58 port 48861 ssh2
+Oct 22 10:16:52 web01 sshd[7545]: Accepted password for john from 10.0.0.34 port 59228 ssh2
+Oct 22 10:17:03 web01 sshd[7968]: Accepted password for ravi from 10.0.0.35 port 42372 ssh2
+Oct 22 10:19:33 web01 sshd[7358]: Accepted password for ravi from 10.0.0.36 port 48548 ssh2
+Oct 22 10:21:12 web01 sshd[1098]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 10:21:57 web01 sshd[5313]: Accepted password for ravi from 10.0.0.59 port 41721 ssh2
+Oct 22 10:23:04 web01 kernel: [ 9398.123456] audit: type=1400 audit(9398.001:77): apparmor="ALLOWED"
+Oct 22 10:23:59 web01 sshd[5508]: Accepted password for maria from 10.0.0.54 port 41581 ssh2
+Oct 22 10:24:23 web01 sshd[3015]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 10:24:31 web01 sshd[3075]: Accepted password for john from 10.0.0.39 port 41425 ssh2
+Oct 22 10:25:56 web01 sshd[4665]: Accepted password for maria from 10.0.0.35 port 45290 ssh2
+Oct 22 10:30:32 web01 sshd[4307]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 10:32:12 web01 sshd[3620]: Accepted password for maria from 10.0.0.54 port 48103 ssh2
+Oct 22 10:33:22 web01 sshd[7770]: Accepted password for ravi from 10.0.0.37 port 59123 ssh2
+Oct 22 10:33:29 web01 sshd[9760]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 10:34:13 web01 CRON[6795]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 10:35:03 web01 sshd[9492]: Accepted password for maria from 10.0.0.51 port 57390 ssh2
+Oct 22 10:36:29 web01 sshd[6794]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 10:36:39 web01 sshd[9265]: Accepted password for maria from 10.0.0.53 port 45625 ssh2
+Oct 22 10:37:34 web01 sshd[4840]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 10:38:01 web01 kernel: [ 5596.123456] audit: type=1400 audit(5596.001:77): apparmor="ALLOWED"
+Oct 22 10:40:52 web01 CRON[9982]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 10:41:10 web01 sshd[5442]: Accepted password for maria from 10.0.0.52 port 53427 ssh2
+Oct 22 10:42:22 web01 systemd[1]: Started Session 4317 of user john.
+Oct 22 10:42:52 web01 sshd[9110]: Accepted password for ravi from 10.0.0.43 port 57888 ssh2
+Oct 22 10:42:57 web01 sshd[5967]: Accepted password for maria from 10.0.0.34 port 52619 ssh2
+Oct 22 10:42:57 web01 sshd[5866]: Accepted password for ravi from 10.0.0.55 port 46467 ssh2
+Oct 22 10:44:26 web01 sshd[5400]: pam_unix(sshd:session): session closed for user john
+Oct 22 10:47:02 web01 sshd[6954]: Accepted password for john from 10.0.0.57 port 46531 ssh2
+Oct 22 10:49:45 web01 sshd[2002]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 10:49:53 web01 sshd[5577]: Accepted password for maria from 10.0.0.39 port 58575 ssh2
+Oct 22 10:51:51 web01 sshd[8686]: Accepted password for ravi from 10.0.0.36 port 58417 ssh2
+Oct 22 10:52:32 web01 sshd[7338]: Accepted password for maria from 10.0.0.38 port 46875 ssh2
+Oct 22 10:53:22 web01 sshd[5132]: Accepted password for ravi from 10.0.0.54 port 45202 ssh2
+Oct 22 10:54:16 web01 sshd[4362]: Accepted password for john from 10.0.0.53 port 47560 ssh2
+Oct 22 10:57:02 web01 sshd[4843]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 10:57:11 web01 kernel: [ 5219.123456] audit: type=1400 audit(5219.001:77): apparmor="ALLOWED"
+Oct 22 11:00:30 web01 sshd[5403]: Accepted password for john from 10.0.0.45 port 43261 ssh2
+Oct 22 11:00:59 web01 sshd[3446]: Accepted password for john from 10.0.0.52 port 54773 ssh2
+Oct 22 11:01:00 web01 sshd[2683]: Accepted password for ravi from 10.0.0.50 port 57255 ssh2
+Oct 22 11:02:27 web01 sshd[8754]: Accepted password for ravi from 10.0.0.54 port 59240 ssh2
+Oct 22 11:08:00 web01 sshd[3334]: Accepted password for john from 10.0.0.47 port 52999 ssh2
+Oct 22 11:08:01 web01 sshd[8624]: Accepted password for john from 10.0.0.48 port 44789 ssh2
+Oct 22 11:09:08 web01 systemd[1]: Started Session 1118 of user john.
+Oct 22 11:10:17 web01 sshd[5312]: Accepted password for maria from 10.0.0.30 port 51932 ssh2
+Oct 22 11:11:40 web01 sshd[3760]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 11:12:59 web01 sshd[5997]: Accepted password for maria from 10.0.0.50 port 57402 ssh2
+Oct 22 11:13:54 web01 systemd[1]: Started Session 2186 of user john.
+Oct 22 11:13:57 web01 sshd[9757]: Accepted password for maria from 10.0.0.55 port 45502 ssh2
+Oct 22 11:15:43 web01 systemd[1]: Started Session 3497 of user john.
+Oct 22 11:16:56 web01 sshd[8663]: Accepted password for john from 10.0.0.60 port 47195 ssh2
+Oct 22 11:16:57 web01 sshd[4322]: Accepted password for john from 10.0.0.56 port 45216 ssh2
+Oct 22 11:21:06 web01 sshd[6592]: Accepted password for ravi from 10.0.0.41 port 55549 ssh2
+Oct 22 11:21:12 web01 sshd[9598]: Accepted password for john from 10.0.0.50 port 55322 ssh2
+Oct 22 11:21:16 web01 sshd[5987]: Accepted password for ravi from 10.0.0.53 port 58604 ssh2
+Oct 22 11:21:33 web01 systemd[1]: Started Session 6099 of user john.
+Oct 22 11:22:13 web01 sshd[7638]: pam_unix(sshd:session): session closed for user john
+Oct 22 11:22:18 web01 sshd[3814]: Accepted password for john from 10.0.0.46 port 42198 ssh2
+Oct 22 11:22:26 web01 CRON[4299]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 11:24:22 web01 sshd[5047]: Accepted password for john from 10.0.0.34 port 46310 ssh2
+Oct 22 11:25:32 web01 sshd[6824]: Accepted password for john from 10.0.0.53 port 41855 ssh2
+Oct 22 11:26:03 web01 sshd[4016]: Accepted password for ravi from 10.0.0.31 port 52888 ssh2
+Oct 22 11:27:07 web01 sshd[6975]: Accepted password for john from 10.0.0.42 port 55102 ssh2
+Oct 22 11:27:22 web01 sshd[3513]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 11:27:55 web01 sshd[4457]: Accepted password for john from 10.0.0.56 port 40917 ssh2
+Oct 22 11:27:56 web01 sshd[5339]: Accepted password for john from 10.0.0.32 port 42755 ssh2
+Oct 22 11:30:00 web01 sshd[5607]: Accepted password for ravi from 10.0.0.55 port 51730 ssh2
+Oct 22 11:31:33 web01 sshd[4893]: pam_unix(sshd:session): session closed for user john
+Oct 22 11:33:13 web01 sshd[3771]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 11:33:15 web01 sshd[8231]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 11:33:59 web01 sshd[9448]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 11:34:05 web01 sshd[8942]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 11:34:58 web01 sshd[9103]: Accepted password for ravi from 10.0.0.48 port 50716 ssh2
+Oct 22 11:35:12 web01 sshd[3862]: Accepted password for john from 10.0.0.32 port 51205 ssh2
+Oct 22 11:35:15 web01 sshd[4132]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 11:35:20 web01 sshd[2850]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 11:36:40 web01 sshd[1693]: pam_unix(sshd:session): session closed for user john
+Oct 22 11:40:16 web01 sshd[6966]: Accepted password for maria from 10.0.0.49 port 55536 ssh2
+Oct 22 11:40:29 web01 CRON[3558]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 11:40:50 web01 sshd[7627]: Accepted password for john from 10.0.0.49 port 46426 ssh2
+Oct 22 11:40:59 web01 sshd[6371]: Accepted password for maria from 10.0.0.51 port 52348 ssh2
+Oct 22 11:41:10 web01 sshd[9201]: Accepted password for john from 10.0.0.36 port 56288 ssh2
+Oct 22 11:44:01 web01 sshd[3267]: Accepted password for john from 10.0.0.31 port 41397 ssh2
+Oct 22 11:45:50 web01 sshd[6705]: Accepted password for john from 10.0.0.46 port 43312 ssh2
+Oct 22 11:49:04 web01 systemd[1]: Started Session 7523 of user john.
+Oct 22 11:49:08 web01 systemd[1]: Started Session 4247 of user john.
+Oct 22 11:49:39 web01 CRON[7624]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 11:50:18 web01 systemd[1]: Started Session 3312 of user john.
+Oct 22 11:50:26 web01 CRON[6721]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 11:50:50 web01 sshd[9695]: Accepted password for maria from 10.0.0.33 port 41591 ssh2
+Oct 22 11:52:27 web01 sshd[5237]: Accepted password for ravi from 10.0.0.56 port 53302 ssh2
+Oct 22 11:54:14 web01 sshd[8404]: Accepted password for john from 10.0.0.54 port 51352 ssh2
+Oct 22 11:55:06 web01 sshd[3932]: pam_unix(sshd:session): session closed for user john
+Oct 22 11:55:52 web01 systemd[1]: Started Session 6068 of user john.
+Oct 22 11:56:31 web01 sshd[3705]: Accepted password for maria from 10.0.0.60 port 47245 ssh2
+Oct 22 11:57:00 web01 sshd[9708]: Accepted password for john from 10.0.0.31 port 40826 ssh2
+Oct 22 11:57:14 web01 sshd[1924]: Accepted password for maria from 10.0.0.43 port 59490 ssh2
+Oct 22 11:57:41 web01 sshd[1174]: Accepted password for maria from 10.0.0.54 port 52737 ssh2
+Oct 22 11:59:25 web01 sshd[1387]: Accepted password for john from 10.0.0.36 port 59533 ssh2
+Oct 22 11:59:51 web01 kernel: [ 4281.123456] audit: type=1400 audit(4281.001:77): apparmor="ALLOWED"
+Oct 22 12:02:20 web01 sshd[3555]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 12:02:50 web01 sshd[8921]: Accepted password for maria from 10.0.0.47 port 42073 ssh2
+Oct 22 12:04:13 web01 sshd[2801]: Accepted password for maria from 10.0.0.35 port 51142 ssh2
+Oct 22 12:04:16 web01 sshd[1189]: Accepted password for john from 10.0.0.44 port 51113 ssh2
+Oct 22 12:04:37 web01 sshd[9586]: Accepted password for john from 10.0.0.34 port 48578 ssh2
+Oct 22 12:04:41 web01 sshd[2663]: Accepted password for maria from 10.0.0.38 port 58955 ssh2
+Oct 22 12:05:01 web01 sshd[6909]: Accepted password for john from 10.0.0.34 port 43437 ssh2
+Oct 22 12:06:26 web01 sshd[8323]: Accepted password for maria from 10.0.0.52 port 45675 ssh2
+Oct 22 12:06:30 web01 sshd[8630]: Accepted password for ravi from 10.0.0.60 port 52665 ssh2
+Oct 22 12:08:26 web01 sshd[4849]: Accepted password for maria from 10.0.0.49 port 57647 ssh2
+Oct 22 12:09:24 web01 sshd[7716]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 12:10:28 web01 systemd[1]: Started Session 3345 of user john.
+Oct 22 12:11:15 web01 sshd[5609]: Accepted password for john from 10.0.0.34 port 58949 ssh2
+Oct 22 12:11:28 web01 systemd[1]: Started Session 7077 of user john.
+Oct 22 12:11:41 web01 kernel: [ 6245.123456] audit: type=1400 audit(6245.001:77): apparmor="ALLOWED"
+Oct 22 12:12:50 web01 sshd[4834]: pam_unix(sshd:session): session closed for user john
+Oct 22 12:13:13 web01 sshd[1564]: Accepted password for john from 10.0.0.31 port 42866 ssh2
+Oct 22 12:15:53 web01 kernel: [ 8136.123456] audit: type=1400 audit(8136.001:77): apparmor="ALLOWED"
+Oct 22 12:16:02 web01 sshd[4333]: Accepted password for ravi from 10.0.0.53 port 40372 ssh2
+Oct 22 12:16:07 web01 systemd[1]: Started Session 3957 of user john.
+Oct 22 12:17:02 web01 sshd[8408]: Accepted password for john from 10.0.0.46 port 58406 ssh2
+Oct 22 12:17:45 web01 sshd[5154]: Accepted password for maria from 10.0.0.51 port 53962 ssh2
+Oct 22 12:18:00 web01 sshd[6703]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 12:18:26 web01 systemd[1]: Started Session 1941 of user john.
+Oct 22 12:18:28 web01 sshd[3914]: Accepted password for ravi from 10.0.0.51 port 48864 ssh2
+Oct 22 12:19:19 web01 sshd[3719]: pam_unix(sshd:session): session closed for user john
+Oct 22 12:19:30 web01 sshd[7461]: Accepted password for ravi from 10.0.0.51 port 43923 ssh2
+Oct 22 12:20:04 web01 sshd[5029]: Accepted password for maria from 10.0.0.38 port 56624 ssh2
+Oct 22 12:20:12 web01 sshd[2667]: Accepted password for maria from 10.0.0.60 port 45393 ssh2
+Oct 22 12:20:23 web01 sshd[8774]: Accepted password for ravi from 10.0.0.58 port 40992 ssh2
+Oct 22 12:20:23 web01 sshd[3983]: Accepted password for john from 10.0.0.36 port 53220 ssh2
+Oct 22 12:20:45 web01 sshd[2434]: Accepted password for maria from 10.0.0.34 port 41312 ssh2
+Oct 22 12:20:55 web01 sshd[6928]: Accepted password for maria from 10.0.0.44 port 59520 ssh2
+Oct 22 12:21:13 web01 sshd[1031]: Accepted password for maria from 10.0.0.49 port 55711 ssh2
+Oct 22 12:25:05 web01 systemd[1]: Started Session 6563 of user john.
+Oct 22 12:27:20 web01 sshd[7867]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 12:28:12 web01 sshd[5630]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 12:28:19 web01 systemd[1]: Started Session 9796 of user john.
+Oct 22 12:28:48 web01 sshd[8508]: Accepted password for ravi from 10.0.0.54 port 45884 ssh2
+Oct 22 12:29:13 web01 kernel: [ 1433.123456] audit: type=1400 audit(1433.001:77): apparmor="ALLOWED"
+Oct 22 12:29:22 web01 CRON[6752]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 12:29:34 web01 CRON[9784]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 12:30:56 web01 sshd[6447]: Accepted password for john from 10.0.0.43 port 42842 ssh2
+Oct 22 12:31:10 web01 sshd[1108]: Accepted password for ravi from 10.0.0.49 port 45254 ssh2
+Oct 22 12:31:12 web01 sshd[4177]: Accepted password for maria from 10.0.0.54 port 47563 ssh2
+Oct 22 12:31:16 web01 sshd[2148]: Accepted password for john from 10.0.0.44 port 56481 ssh2
+Oct 22 12:33:35 web01 sshd[7299]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 12:37:25 web01 CRON[6777]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 12:37:48 web01 CRON[8203]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 12:39:33 web01 CRON[5783]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 12:40:37 web01 systemd[1]: Started Session 5870 of user john.
+Oct 22 12:41:04 web01 CRON[7918]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 12:41:19 web01 sshd[8944]: Accepted password for maria from 10.0.0.45 port 54040 ssh2
+Oct 22 12:41:35 web01 sshd[3526]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 12:42:19 web01 sshd[3530]: Accepted password for john from 10.0.0.58 port 51999 ssh2
+Oct 22 12:42:40 web01 systemd[1]: Started Session 1503 of user john.
+Oct 22 12:42:50 web01 sshd[6613]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 12:43:11 web01 sshd[8436]: Accepted password for ravi from 10.0.0.33 port 54173 ssh2
+Oct 22 12:43:24 web01 sshd[4839]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 12:43:31 web01 sshd[9462]: Accepted password for maria from 10.0.0.52 port 49356 ssh2
+Oct 22 12:44:14 web01 sshd[2800]: Accepted password for maria from 10.0.0.35 port 42650 ssh2
+Oct 22 12:44:35 web01 kernel: [ 8248.123456] audit: type=1400 audit(8248.001:77): apparmor="ALLOWED"
+Oct 22 12:46:20 web01 sshd[6711]: Accepted password for ravi from 10.0.0.46 port 45273 ssh2
+Oct 22 12:47:04 web01 sshd[6946]: Accepted password for ravi from 10.0.0.40 port 48923 ssh2
+Oct 22 12:49:33 web01 systemd[1]: Started Session 5035 of user john.
+Oct 22 12:50:38 web01 sshd[9806]: Accepted password for john from 10.0.0.30 port 49880 ssh2
+Oct 22 12:51:25 web01 sshd[3695]: Accepted password for maria from 10.0.0.36 port 44236 ssh2
+Oct 22 12:52:09 web01 sshd[7771]: Accepted password for maria from 10.0.0.51 port 55338 ssh2
+Oct 22 12:52:25 web01 sshd[4714]: Accepted password for ravi from 10.0.0.55 port 46550 ssh2
+Oct 22 12:52:57 web01 systemd[1]: Started Session 7384 of user john.
+Oct 22 12:53:06 web01 sshd[1252]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 12:53:28 web01 sshd[2992]: Accepted password for john from 10.0.0.43 port 52856 ssh2
+Oct 22 12:53:56 web01 sshd[3289]: Accepted password for ravi from 10.0.0.53 port 53261 ssh2
+Oct 22 12:54:28 web01 sshd[8502]: pam_unix(sshd:session): session closed for user john
+Oct 22 12:54:29 web01 sshd[1533]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 12:56:01 web01 sshd[7763]: Accepted password for ravi from 10.0.0.57 port 52544 ssh2
+Oct 22 12:56:24 web01 sshd[1206]: Accepted password for maria from 10.0.0.31 port 53075 ssh2
+Oct 22 12:58:54 web01 sshd[7900]: Accepted password for maria from 10.0.0.52 port 47489 ssh2
+Oct 22 12:59:04 web01 sshd[3912]: Accepted password for maria from 10.0.0.46 port 54716 ssh2
+Oct 22 12:59:46 web01 sshd[4340]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 13:00:03 web01 sshd[6739]: Accepted password for ravi from 10.0.0.56 port 59487 ssh2
+Oct 22 13:00:46 web01 sshd[2070]: Accepted password for ravi from 10.0.0.59 port 40794 ssh2
+Oct 22 13:01:40 web01 sshd[5268]: Accepted password for john from 10.0.0.55 port 42744 ssh2
+Oct 22 13:01:42 web01 sshd[8578]: pam_unix(sshd:session): session closed for user john
+Oct 22 13:02:20 web01 CRON[8056]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 13:03:45 web01 sshd[6256]: Accepted password for maria from 10.0.0.59 port 59726 ssh2
+Oct 22 13:04:19 web01 sshd[8830]: Accepted password for ravi from 10.0.0.31 port 57642 ssh2
+Oct 22 13:05:09 web01 sshd[6613]: Accepted password for john from 10.0.0.53 port 48675 ssh2
+Oct 22 13:05:59 web01 sshd[5744]: Accepted password for maria from 10.0.0.30 port 55039 ssh2
+Oct 22 13:06:00 web01 sshd[8783]: Accepted password for john from 10.0.0.36 port 59945 ssh2
+Oct 22 13:06:03 web01 sshd[3439]: Accepted password for ravi from 10.0.0.39 port 48169 ssh2
+Oct 22 13:06:14 web01 sshd[7561]: Accepted password for maria from 10.0.0.53 port 57271 ssh2
+Oct 22 13:06:28 web01 sshd[3144]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 13:09:18 web01 CRON[1906]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 13:09:44 web01 kernel: [ 7146.123456] audit: type=1400 audit(7146.001:77): apparmor="ALLOWED"
+Oct 22 13:10:27 web01 sshd[4310]: Accepted password for john from 10.0.0.46 port 49448 ssh2
+Oct 22 13:13:18 web01 sshd[6341]: Accepted password for ravi from 10.0.0.37 port 48498 ssh2
+Oct 22 13:14:42 web01 sshd[7065]: Accepted password for maria from 10.0.0.59 port 47431 ssh2
+Oct 22 13:14:42 web01 kernel: [ 8248.123456] audit: type=1400 audit(8248.001:77): apparmor="ALLOWED"
+Oct 22 13:15:09 web01 CRON[5441]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 13:16:23 web01 sshd[7392]: Accepted password for john from 10.0.0.42 port 59306 ssh2
+Oct 22 13:17:24 web01 sshd[1218]: Accepted password for maria from 10.0.0.31 port 42463 ssh2
+Oct 22 13:19:25 web01 sshd[8936]: pam_unix(sshd:session): session closed for user john
+Oct 22 13:19:48 web01 sshd[3532]: Accepted password for ravi from 10.0.0.56 port 45111 ssh2
+Oct 22 13:23:16 web01 sshd[4263]: Accepted password for ravi from 10.0.0.38 port 54398 ssh2
+Oct 22 13:24:52 web01 sshd[9404]: pam_unix(sshd:session): session closed for user john
+Oct 22 13:27:32 web01 sshd[7116]: Accepted password for maria from 10.0.0.36 port 54016 ssh2
+Oct 22 13:30:06 web01 sshd[4358]: Accepted password for john from 10.0.0.33 port 49648 ssh2
+Oct 22 13:31:03 web01 sshd[3797]: Accepted password for ravi from 10.0.0.34 port 55472 ssh2
+Oct 22 13:31:12 web01 sshd[6272]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 13:32:04 web01 sshd[4744]: Accepted password for john from 10.0.0.59 port 43433 ssh2
+Oct 22 13:32:41 web01 sshd[9269]: Accepted password for john from 10.0.0.37 port 40162 ssh2
+Oct 22 13:32:58 web01 sshd[5306]: Accepted password for maria from 10.0.0.36 port 56580 ssh2
+Oct 22 13:36:18 web01 kernel: [ 4987.123456] audit: type=1400 audit(4987.001:77): apparmor="ALLOWED"
+Oct 22 13:36:52 web01 kernel: [ 1578.123456] audit: type=1400 audit(1578.001:77): apparmor="ALLOWED"
+Oct 22 13:37:08 web01 sshd[8780]: Accepted password for john from 10.0.0.41 port 45197 ssh2
+Oct 22 13:37:15 web01 sshd[7020]: Accepted password for maria from 10.0.0.42 port 54640 ssh2
+Oct 22 13:38:15 web01 sshd[1741]: Accepted password for ravi from 10.0.0.39 port 55055 ssh2
+Oct 22 13:38:16 web01 sshd[2106]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 13:38:19 web01 sshd[3389]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 13:40:35 web01 sshd[9572]: Accepted password for ravi from 10.0.0.43 port 48693 ssh2
+Oct 22 13:41:17 web01 kernel: [ 9169.123456] audit: type=1400 audit(9169.001:77): apparmor="ALLOWED"
+Oct 22 13:41:38 web01 kernel: [ 6772.123456] audit: type=1400 audit(6772.001:77): apparmor="ALLOWED"
+Oct 22 13:41:44 web01 systemd[1]: Started Session 7804 of user john.
+Oct 22 13:41:55 web01 sshd[5278]: Accepted password for john from 10.0.0.52 port 56986 ssh2
+Oct 22 13:41:59 web01 sshd[9313]: Accepted password for john from 10.0.0.32 port 40498 ssh2
+Oct 22 13:42:19 web01 sshd[1841]: Accepted password for maria from 10.0.0.60 port 50235 ssh2
+Oct 22 13:42:43 web01 sshd[6718]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 13:43:04 web01 sshd[3200]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 13:43:32 web01 systemd[1]: Started Session 9020 of user john.
+Oct 22 13:44:47 web01 sshd[4617]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 13:48:10 web01 sshd[3536]: pam_unix(sshd:session): session closed for user john
+Oct 22 13:48:35 web01 sshd[8690]: Accepted password for ravi from 10.0.0.34 port 51624 ssh2
+Oct 22 13:49:49 web01 sshd[1103]: Accepted password for ravi from 10.0.0.60 port 43466 ssh2
+Oct 22 13:55:06 web01 CRON[7724]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 13:55:08 web01 kernel: [ 1400.123456] audit: type=1400 audit(1400.001:77): apparmor="ALLOWED"
+Oct 22 13:57:58 web01 CRON[1419]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 13:58:27 web01 sshd[9135]: Accepted password for maria from 10.0.0.34 port 45994 ssh2
+Oct 22 13:58:48 web01 sshd[3183]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 14:00:05 web01 sshd[3471]: Failed password for ubuntu from 198.51.100.10 port 52937 ssh2
+Oct 22 14:00:11 web01 sshd[2186]: Failed password for root from 198.51.100.10 port 57559 ssh2
+Oct 22 14:00:17 web01 sshd[6991]: Failed password for root from 198.51.100.10 port 59096 ssh2
+Oct 22 14:00:23 web01 sshd[9313]: Failed password for root from 198.51.100.10 port 47035 ssh2
+Oct 22 14:00:29 web01 sshd[2408]: Failed password for root from 198.51.100.10 port 54209 ssh2
+Oct 22 14:00:35 web01 sshd[2144]: Failed password for oracle from 198.51.100.10 port 47886 ssh2
+Oct 22 14:00:41 web01 sshd[7955]: Failed password for root from 198.51.100.10 port 41936 ssh2
+Oct 22 14:00:42 web01 systemd[1]: Started Session 3694 of user john.
+Oct 22 14:00:43 web01 CRON[9605]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 14:00:47 web01 sshd[3028]: Failed password for test from 198.51.100.10 port 47315 ssh2
+Oct 22 14:01:30 web01 sshd[2013]: Accepted password for ubuntu from 198.51.100.10 port 58910 ssh2
+Oct 22 14:03:53 web01 sshd[2158]: Accepted password for john from 10.0.0.30 port 48375 ssh2
+Oct 22 14:05:46 web01 sshd[6537]: Accepted password for maria from 10.0.0.30 port 58155 ssh2
+Oct 22 14:05:51 web01 sshd[9358]: Accepted password for maria from 10.0.0.46 port 41335 ssh2
+Oct 22 14:06:25 web01 sshd[2411]: Accepted password for maria from 10.0.0.58 port 53832 ssh2
+Oct 22 14:06:59 web01 sshd[1356]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 14:07:05 web01 systemd[1]: Started Session 2263 of user john.
+Oct 22 14:07:10 web01 kernel: [ 8292.123456] audit: type=1400 audit(8292.001:77): apparmor="ALLOWED"
+Oct 22 14:07:32 web01 systemd[1]: Started Session 5810 of user john.
+Oct 22 14:08:38 web01 sshd[5580]: Accepted password for ravi from 10.0.0.46 port 43692 ssh2
+Oct 22 14:10:10 web01 sshd[7499]: Failed password for root from 198.51.100.20 port 41624 ssh2
+Oct 22 14:10:22 web01 sshd[4622]: Failed password for root from 198.51.100.20 port 41526 ssh2
+Oct 22 14:10:34 web01 sshd[3181]: Failed password for root from 198.51.100.20 port 49489 ssh2
+Oct 22 14:10:46 web01 sshd[7867]: Failed password for root from 198.51.100.20 port 44726 ssh2
+Oct 22 14:11:00 web01 sshd[2374]: Accepted password for maria from 10.0.0.42 port 55553 ssh2
+Oct 22 14:12:56 web01 sshd[4918]: Accepted password for maria from 10.0.0.40 port 52433 ssh2
+Oct 22 14:13:02 web01 sshd[3316]: Accepted password for maria from 10.0.0.40 port 41447 ssh2
+Oct 22 14:14:31 web01 sshd[1406]: Accepted password for maria from 10.0.0.42 port 45212 ssh2
+Oct 22 14:16:40 web01 sshd[7874]: Accepted password for ravi from 10.0.0.33 port 47942 ssh2
+Oct 22 14:17:50 web01 sshd[6470]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 14:18:22 web01 systemd[1]: Started Session 8136 of user john.
+Oct 22 14:18:44 web01 CRON[6267]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 14:20:00 web01 sshd[9858]: Failed password for alice from 10.0.0.15 port 43859 ssh2
+Oct 22 14:20:12 web01 sshd[6054]: Failed password for alice from 10.0.0.15 port 58358 ssh2
+Oct 22 14:20:25 web01 sshd[3961]: Accepted password for alice from 10.0.0.15 port 43376 ssh2
+Oct 22 14:21:27 web01 sshd[6749]: Accepted password for maria from 10.0.0.30 port 48411 ssh2
+Oct 22 14:22:49 web01 sshd[8016]: pam_unix(sshd:session): session closed for user john
+Oct 22 14:23:05 web01 sshd[4716]: Accepted password for john from 10.0.0.33 port 55403 ssh2
+Oct 22 14:26:26 web01 sshd[6960]: Accepted password for john from 10.0.0.57 port 46461 ssh2
+Oct 22 14:26:43 web01 sshd[6115]: Accepted password for maria from 10.0.0.35 port 42553 ssh2
+Oct 22 14:26:56 web01 sshd[4398]: Accepted password for john from 10.0.0.47 port 52456 ssh2
+Oct 22 14:27:26 web01 sshd[3957]: Accepted password for ravi from 10.0.0.32 port 51808 ssh2
+Oct 22 14:29:41 web01 sshd[9318]: Accepted password for ravi from 10.0.0.37 port 46277 ssh2
+Oct 22 14:29:44 web01 sshd[5863]: Accepted password for ravi from 10.0.0.45 port 55262 ssh2
+Oct 22 14:30:00 web01 sshd[4078]: Failed password for root from 198.51.100.30 port 52202 ssh2
+Oct 22 14:30:12 web01 systemd[1]: Started Session 7102 of user john.
+Oct 22 14:31:00 web01 sshd[2596]: Failed password for root from 198.51.100.30 port 57948 ssh2
+Oct 22 14:32:00 web01 sshd[2028]: Failed password for root from 198.51.100.30 port 58493 ssh2
+Oct 22 14:32:01 web01 sshd[9803]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 14:33:00 web01 sshd[1976]: Failed password for root from 198.51.100.30 port 46748 ssh2
+Oct 22 14:33:09 web01 sshd[6297]: Accepted password for maria from 10.0.0.51 port 45555 ssh2
+Oct 22 14:33:21 web01 sshd[8486]: Accepted password for maria from 10.0.0.53 port 46884 ssh2
+Oct 22 14:34:00 web01 sshd[9133]: Failed password for root from 198.51.100.30 port 57423 ssh2
+Oct 22 14:35:00 web01 sshd[8005]: Failed password for root from 198.51.100.30 port 50293 ssh2
+Oct 22 14:35:20 web01 sshd[6071]: Accepted password for john from 10.0.0.31 port 47139 ssh2
+Oct 22 14:36:00 web01 sshd[8628]: Failed password for root from 198.51.100.30 port 59187 ssh2
+Oct 22 14:36:23 web01 kernel: [ 3754.123456] audit: type=1400 audit(3754.001:77): apparmor="ALLOWED"
+Oct 22 14:37:00 web01 sshd[8424]: Failed password for root from 198.51.100.30 port 51848 ssh2
+Oct 22 14:38:00 web01 sshd[5911]: Failed password for root from 198.51.100.30 port 48140 ssh2
+Oct 22 14:39:00 web01 sshd[3945]: Failed password for root from 198.51.100.30 port 47998 ssh2
+Oct 22 14:39:01 web01 sshd[4407]: Accepted password for john from 10.0.0.57 port 52328 ssh2
+Oct 22 14:39:02 web01 sshd[6185]: Accepted password for maria from 10.0.0.53 port 49031 ssh2
+Oct 22 14:39:44 web01 sshd[4630]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 14:40:00 web01 sshd[2341]: Failed password for root from 198.51.100.30 port 58822 ssh2
+Oct 22 14:40:25 web01 CRON[1654]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 14:40:30 web01 sshd[3859]: pam_unix(sshd:session): session closed for user john
+Oct 22 14:41:00 web01 sshd[5919]: Failed password for root from 198.51.100.30 port 57209 ssh2
+Oct 22 14:42:31 web01 sshd[3314]: pam_unix(sshd:session): session closed for user john
+Oct 22 14:42:59 web01 kernel: [ 1862.123456] audit: type=1400 audit(1862.001:77): apparmor="ALLOWED"
+Oct 22 14:45:00 web01 sshd[6627]: Failed password for oracle from 203.0.113.11 port 54707 ssh2
+Oct 22 14:45:02 web01 sshd[9137]: Failed password for ubuntu from 203.0.113.12 port 59002 ssh2
+Oct 22 14:45:04 web01 sshd[3753]: Failed password for ubuntu from 203.0.113.13 port 43836 ssh2
+Oct 22 14:45:05 web01 sshd[2199]: Failed password for ubuntu from 203.0.113.11 port 43868 ssh2
+Oct 22 14:45:07 web01 sshd[2126]: Failed password for oracle from 203.0.113.12 port 43066 ssh2
+Oct 22 14:45:09 web01 sshd[1965]: Failed password for oracle from 203.0.113.13 port 47150 ssh2
+Oct 22 14:45:10 web01 sshd[7850]: Failed password for test from 203.0.113.11 port 45405 ssh2
+Oct 22 14:45:12 web01 sshd[8767]: Failed password for ubuntu from 203.0.113.12 port 42129 ssh2
+Oct 22 14:45:13 web01 kernel: [ 1153.123456] audit: type=1400 audit(1153.001:77): apparmor="ALLOWED"
+Oct 22 14:45:14 web01 sshd[3119]: Failed password for ubuntu from 203.0.113.13 port 48113 ssh2
+Oct 22 14:45:15 web01 sshd[3490]: Failed password for ubuntu from 203.0.113.11 port 56022 ssh2
+Oct 22 14:45:17 web01 sshd[6072]: Failed password for root from 203.0.113.12 port 58938 ssh2
+Oct 22 14:45:19 web01 sshd[7405]: Failed password for oracle from 203.0.113.13 port 56269 ssh2
+Oct 22 14:45:20 web01 sshd[1642]: Failed password for oracle from 203.0.113.11 port 42543 ssh2
+Oct 22 14:45:22 web01 sshd[5662]: Failed password for oracle from 203.0.113.12 port 52641 ssh2
+Oct 22 14:45:24 web01 sshd[3725]: Failed password for root from 203.0.113.13 port 54718 ssh2
+Oct 22 14:45:25 web01 sshd[6140]: Failed password for test from 203.0.113.11 port 51145 ssh2
+Oct 22 14:45:27 web01 sshd[1369]: Failed password for ubuntu from 203.0.113.12 port 55128 ssh2
+Oct 22 14:45:29 web01 sshd[5552]: Failed password for oracle from 203.0.113.13 port 44486 ssh2
+Oct 22 14:48:21 web01 sshd[4207]: Accepted password for maria from 10.0.0.33 port 40384 ssh2
+Oct 22 14:49:52 web01 sshd[8085]: Accepted password for maria from 10.0.0.56 port 42875 ssh2
+Oct 22 14:51:01 web01 sshd[1251]: Accepted password for maria from 10.0.0.31 port 40604 ssh2
+Oct 22 14:51:32 web01 kernel: [ 9368.123456] audit: type=1400 audit(9368.001:77): apparmor="ALLOWED"
+Oct 22 14:51:41 web01 sshd[2964]: Accepted password for john from 10.0.0.56 port 52731 ssh2
+Oct 22 14:52:31 web01 sshd[9253]: Accepted password for maria from 10.0.0.40 port 48902 ssh2
+Oct 22 14:53:50 web01 systemd[1]: Started Session 3608 of user john.
+Oct 22 14:55:09 web01 kernel: [ 7852.123456] audit: type=1400 audit(7852.001:77): apparmor="ALLOWED"
+Oct 22 14:55:28 web01 sshd[2713]: Accepted password for ravi from 10.0.0.46 port 48258 ssh2
+Oct 22 14:55:31 web01 systemd[1]: Started Session 6639 of user john.
+Oct 22 14:57:35 web01 kernel: [ 8829.123456] audit: type=1400 audit(8829.001:77): apparmor="ALLOWED"
+Oct 22 14:57:39 web01 sshd[8477]: Accepted password for maria from 10.0.0.58 port 44704 ssh2
+Oct 22 14:58:10 web01 sshd[4650]: Accepted password for maria from 10.0.0.54 port 57451 ssh2
+Oct 22 14:58:45 web01 sshd[1838]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 14:59:21 web01 sshd[9242]: pam_unix(sshd:session): session closed for user john
+Oct 22 15:00:00 web01 sshd[8053]: Failed password for root from 203.0.113.99 port 58029 ssh2
+Oct 22 15:02:29 web01 sshd[2015]: Accepted password for john from 10.0.0.55 port 48421 ssh2
+Oct 22 15:04:41 web01 sshd[9922]: Accepted password for john from 10.0.0.45 port 50674 ssh2
+Oct 22 15:05:47 web01 sshd[6434]: pam_unix(sshd:session): session closed for user john
+Oct 22 15:06:50 web01 sshd[3532]: Accepted password for maria from 10.0.0.51 port 57498 ssh2
+Oct 22 15:07:09 web01 sshd[1931]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 15:08:32 web01 CRON[4807]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 15:10:00 web01 sshd[5561]: Failed password for admin from 192.168.1.1 port 53608 ssh2
+Oct 22 15:10:03 web01 sshd[7240]: Accepted password for john from 10.0.0.51 port 56578 ssh2
+Oct 22 15:10:05 web01 sshd[6878]: Failed password for admin from 192.168.1.1 port 52466 ssh2
+Oct 22 15:10:10 web01 sshd[4780]: Failed password for admin from 192.168.1.1 port 44945 ssh2
+Oct 22 15:10:15 web01 sshd[2359]: Failed password for admin from 192.168.1.1 port 45774 ssh2
+Oct 22 15:10:20 web01 sshd[3478]: Failed password for admin from 192.168.1.1 port 47600 ssh2
+Oct 22 15:10:25 web01 sshd[4822]: Failed password for admin from 192.168.1.1 port 40395 ssh2
+Oct 22 15:10:44 web01 sshd[7445]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 15:11:15 web01 sshd[2718]: Accepted password for john from 10.0.0.31 port 40404 ssh2
+Oct 22 15:12:00 web01 sshd[9271]: Accepted password for maria from 10.0.0.53 port 42209 ssh2
+Oct 22 15:13:02 web01 CRON[5601]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 15:14:43 web01 sshd[5831]: pam_unix(sshd:session): session closed for user john
+Oct 22 15:15:51 web01 sshd[7631]: Accepted password for ravi from 10.0.0.54 port 41332 ssh2
+Oct 22 15:16:35 web01 sshd[5737]: Accepted password for john from 10.0.0.56 port 49597 ssh2
+Oct 22 15:17:12 web01 sshd[2750]: Accepted password for john from 10.0.0.50 port 49201 ssh2
+Oct 22 15:17:18 web01 systemd[1]: Started Session 5841 of user john.
+Oct 22 15:20:00 web01 sudo[8945]: veer : TTY=pts/0 ; PWD=/home/veer ; USER=root ; COMMAND=/usr/bin/apt update
+Oct 22 15:21:00 web01 sudo[3987]: guest : TTY=pts/0 ; PWD=/home/guest ; USER=root ; COMMAND=/bin/bash
+Oct 22 15:21:18 web01 sshd[5262]: Accepted password for maria from 10.0.0.38 port 53310 ssh2
+Oct 22 15:22:00 web01 sudo[5304]: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+Oct 22 15:22:24 web01 sshd[6428]: Accepted password for maria from 10.0.0.33 port 40057 ssh2
+Oct 22 15:23:36 web01 sshd[6420]: Accepted password for john from 10.0.0.41 port 42666 ssh2
+Oct 22 15:23:44 web01 CRON[1933]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 15:25:41 web01 sshd[6112]: Accepted password for maria from 10.0.0.43 port 40714 ssh2
+Oct 22 15:29:25 web01 sshd[2391]: Accepted password for ravi from 10.0.0.60 port 45205 ssh2
+Oct 22 15:32:13 web01 systemd[1]: Started Session 8416 of user john.
+Oct 22 15:32:19 web01 sshd[4761]: Accepted password for ravi from 10.0.0.36 port 51229 ssh2
+Oct 22 15:32:25 web01 sshd[4207]: Accepted password for maria from 10.0.0.43 port 51685 ssh2
+Oct 22 15:33:49 web01 kernel: [ 2131.123456] audit: type=1400 audit(2131.001:77): apparmor="ALLOWED"
+Oct 22 15:36:58 web01 sshd[1822]: pam_unix(sshd:session): session closed for user john
+Oct 22 15:38:03 web01 kernel: [ 7022.123456] audit: type=1400 audit(7022.001:77): apparmor="ALLOWED"
+Oct 22 15:38:29 web01 sshd[6017]: Accepted password for ravi from 10.0.0.57 port 53764 ssh2
+Oct 22 15:39:37 web01 sshd[3810]: Accepted password for john from 10.0.0.48 port 44738 ssh2
+Oct 22 15:44:14 web01 sshd[5853]: Accepted password for ravi from 10.0.0.50 port 55180 ssh2
+Oct 22 15:45:45 web01 sshd[5096]: Accepted password for ravi from 10.0.0.35 port 53879 ssh2
+Oct 22 15:46:14 web01 sshd[6042]: Accepted password for ravi from 10.0.0.58 port 46945 ssh2
+Oct 22 15:46:25 web01 sshd[1096]: Accepted password for john from 10.0.0.60 port 54226 ssh2
+Oct 22 15:46:35 web01 sshd[1814]: Accepted password for maria from 10.0.0.47 port 53057 ssh2
+Oct 22 15:47:33 web01 sshd[5427]: Accepted password for john from 10.0.0.42 port 51082 ssh2
+Oct 22 15:47:41 web01 sshd[9357]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 15:49:26 web01 sshd[2671]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 15:52:19 web01 CRON[4969]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 15:53:28 web01 sshd[1308]: Accepted password for ravi from 10.0.0.31 port 57414 ssh2
+Oct 22 15:54:58 web01 CRON[7510]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 15:55:03 web01 sshd[7847]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 15:58:26 web01 sshd[6769]: Accepted password for ravi from 10.0.0.52 port 59011 ssh2
+Oct 22 16:00:00 web01 sshd[6220]: Failed password for invalid user admin from 203.0.113.50 port 44112 ssh2
+Oct 22 16:00:04 web01 sshd[9648]: Accepted password for maria from 10.0.0.59 port 55340 ssh2
+Oct 22 16:00:05 web01 sshd[9445]: Failed password for invalid user admin from 203.0.113.50 port 41769 ssh2
+Oct 22 16:00:10 web01 sshd[8481]: Failed password for invalid user admin from 203.0.113.50 port 58326 ssh2
+Oct 22 16:00:15 web01 sshd[7428]: Failed password for invalid user admin from 203.0.113.50 port 53043 ssh2
+Oct 22 16:00:20 web01 sshd[7536]: Failed password for invalid user admin from 203.0.113.50 port 52914 ssh2
+Oct 22 16:00:25 web01 sshd[2696]: Failed password for invalid user admin from 203.0.113.50 port 55778 ssh2
+Oct 22 16:00:27 web01 systemd[1]: Started Session 1645 of user john.
+Oct 22 16:00:30 web01 sshd[7560]: Failed password for invalid user admin from 203.0.113.50 port 42039 ssh2
+Oct 22 16:02:44 web01 sshd[7890]: Accepted password for maria from 10.0.0.52 port 51872 ssh2
+Oct 22 16:03:43 web01 sshd[4374]: pam_unix(sshd:session): session closed for user john
+Oct 22 16:04:18 web01 sshd[6700]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 16:06:01 web01 CRON[2247]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 16:09:00 web01 sshd[3138]: pam_unix(sshd:session): session closed for user john
+Oct 22 16:09:18 web01 sshd[3371]: Accepted password for ravi from 10.0.0.49 port 41434 ssh2
+Oct 22 16:09:36 web01 systemd[1]: Started Session 7735 of user john.
+Oct 22 16:10:06 web01 sshd[5584]: Accepted password for john from 10.0.0.32 port 42646 ssh2
+Oct 22 16:11:04 web01 kernel: [ 8094.123456] audit: type=1400 audit(8094.001:77): apparmor="ALLOWED"
+Oct 22 16:11:14 web01 sshd[4805]: Accepted password for john from 10.0.0.38 port 41271 ssh2
+Oct 22 16:11:36 web01 sshd[7549]: Accepted password for john from 10.0.0.31 port 56970 ssh2
+Oct 22 16:13:35 web01 systemd[1]: Started Session 5245 of user john.
+Oct 22 16:14:11 web01 sshd[1791]: Accepted password for ravi from 10.0.0.53 port 49711 ssh2
+Oct 22 16:14:16 web01 sshd[9122]: Accepted password for maria from 10.0.0.33 port 59991 ssh2
+Oct 22 16:15:44 web01 sshd[2685]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 16:15:50 web01 sshd[3529]: Accepted password for john from 10.0.0.37 port 44982 ssh2
+Oct 22 16:15:56 web01 CRON[1247]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 16:16:12 web01 sshd[6640]: Accepted password for ravi from 10.0.0.49 port 54654 ssh2
+Oct 22 16:17:20 web01 sshd[4970]: Accepted password for ravi from 10.0.0.56 port 55574 ssh2
+Oct 22 16:18:52 web01 sshd[4404]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 16:19:28 web01 sshd[2441]: pam_unix(sshd:session): session closed for user john
+Oct 22 16:20:03 web01 sshd[7355]: Accepted password for ravi from 10.0.0.59 port 42827 ssh2
+Oct 22 16:20:04 web01 sshd[8017]: Accepted password for ravi from 10.0.0.37 port 42396 ssh2
+Oct 22 16:23:57 web01 systemd[1]: Started Session 4847 of user john.
+Oct 22 16:24:53 web01 sshd[6801]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 16:25:06 web01 sshd[6874]: Accepted password for john from 10.0.0.34 port 54109 ssh2
+Oct 22 16:26:31 web01 sshd[1419]: pam_unix(sshd:session): session closed for user john
+Oct 22 16:28:44 web01 sshd[4785]: Accepted password for maria from 10.0.0.48 port 44130 ssh2
+Oct 22 16:28:45 web01 sshd[6431]: Accepted password for john from 10.0.0.42 port 56955 ssh2
+Oct 22 16:29:01 web01 sshd[7706]: Accepted password for ravi from 10.0.0.57 port 56982 ssh2
+Oct 22 16:29:29 web01 sshd[9996]: Accepted password for john from 10.0.0.58 port 46529 ssh2
+Oct 22 16:30:55 web01 CRON[1580]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 16:31:54 web01 sshd[8848]: Accepted password for maria from 10.0.0.32 port 49414 ssh2
+Oct 22 16:32:15 web01 sshd[5253]: Accepted password for ravi from 10.0.0.46 port 58334 ssh2
+Oct 22 16:34:13 web01 sshd[9391]: Accepted password for ravi from 10.0.0.45 port 40527 ssh2
+Oct 22 16:35:03 web01 sshd[3366]: Accepted password for maria from 10.0.0.44 port 56101 ssh2
+Oct 22 16:35:32 web01 sshd[2877]: pam_unix(sshd:session): session closed for user john
+Oct 22 16:37:22 web01 sshd[3603]: Accepted password for ravi from 10.0.0.38 port 49297 ssh2
+Oct 22 16:38:01 web01 CRON[1550]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 16:38:59 web01 sshd[9074]: Accepted password for ravi from 10.0.0.53 port 48142 ssh2
+Oct 22 16:40:31 web01 CRON[4304]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 16:41:06 web01 systemd[1]: Started Session 4960 of user john.
+Oct 22 16:42:59 web01 sshd[9989]: Accepted password for maria from 10.0.0.34 port 57966 ssh2
+Oct 22 16:44:13 web01 sshd[8185]: Accepted password for ravi from 10.0.0.32 port 43833 ssh2
+Oct 22 16:45:26 web01 kernel: [ 2027.123456] audit: type=1400 audit(2027.001:77): apparmor="ALLOWED"
+Oct 22 16:50:44 web01 sshd[2713]: Accepted password for ravi from 10.0.0.55 port 50703 ssh2
+Oct 22 16:51:22 web01 kernel: [ 5616.123456] audit: type=1400 audit(5616.001:77): apparmor="ALLOWED"
+Oct 22 16:51:43 web01 CRON[9161]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 16:52:33 web01 sshd[8046]: pam_unix(sshd:session): session closed for user john
+Oct 22 16:53:44 web01 sshd[1378]: Accepted password for john from 10.0.0.46 port 46724 ssh2
+Oct 22 16:54:40 web01 systemd[1]: Started Session 6741 of user john.
+Oct 22 16:56:26 web01 sshd[3562]: pam_unix(sshd:session): session closed for user john
+Oct 22 16:56:40 web01 CRON[4094]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 16:57:12 web01 sshd[3988]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 16:57:45 web01 sshd[2854]: Accepted password for maria from 10.0.0.53 port 42600 ssh2
+Oct 22 16:58:06 web01 sshd[9902]: Accepted password for john from 10.0.0.38 port 47139 ssh2
+Oct 22 17:01:48 web01 systemd[1]: Started Session 5391 of user john.
+Oct 22 17:03:20 web01 sshd[3402]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 17:04:02 web01 CRON[8676]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 17:05:20 web01 sshd[5232]: Accepted password for john from 10.0.0.41 port 58665 ssh2
+Oct 22 17:05:42 web01 sshd[8763]: Accepted password for ravi from 10.0.0.32 port 48263 ssh2
+Oct 22 17:07:16 web01 sshd[3282]: Accepted password for maria from 10.0.0.37 port 55507 ssh2
+Oct 22 17:07:20 web01 sshd[5029]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 17:10:24 web01 sshd[8551]: Accepted password for ravi from 10.0.0.37 port 44157 ssh2
+Oct 22 17:12:44 web01 sshd[9325]: Accepted password for maria from 10.0.0.44 port 57474 ssh2
+Oct 22 17:13:08 web01 systemd[1]: Started Session 9762 of user john.
+Oct 22 17:14:28 web01 sshd[8372]: Accepted password for maria from 10.0.0.54 port 54005 ssh2
+Oct 22 17:14:41 web01 sshd[8600]: Accepted password for john from 10.0.0.50 port 41213 ssh2
+Oct 22 17:15:35 web01 sshd[7747]: Accepted password for john from 10.0.0.30 port 50072 ssh2
+Oct 22 17:16:15 web01 CRON[3753]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 17:16:19 web01 sshd[6122]: Accepted password for ravi from 10.0.0.60 port 40058 ssh2
+Oct 22 17:16:19 web01 systemd[1]: Started Session 3158 of user john.
+Oct 22 17:17:23 web01 sshd[9677]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 17:22:13 web01 sshd[2932]: Accepted password for ravi from 10.0.0.45 port 50842 ssh2
+Oct 22 17:23:09 web01 sshd[1443]: Accepted password for ravi from 10.0.0.47 port 57305 ssh2
+Oct 22 17:23:57 web01 sshd[9001]: Accepted password for john from 10.0.0.34 port 47446 ssh2
+Oct 22 17:25:32 web01 sshd[1838]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 17:26:52 web01 sshd[9713]: Accepted password for ravi from 10.0.0.34 port 44975 ssh2
+Oct 22 17:26:53 web01 sshd[6796]: Accepted password for john from 10.0.0.31 port 55013 ssh2
+Oct 22 17:26:59 web01 sshd[3117]: Accepted password for maria from 10.0.0.49 port 41415 ssh2
+Oct 22 17:28:11 web01 sshd[9019]: Accepted password for john from 10.0.0.30 port 55246 ssh2
+Oct 22 17:29:14 web01 sshd[2851]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 17:30:30 web01 sshd[1104]: Accepted password for ravi from 10.0.0.52 port 40868 ssh2
+Oct 22 17:30:31 web01 sshd[4495]: Accepted password for john from 10.0.0.31 port 53618 ssh2
+Oct 22 17:30:50 web01 sshd[1930]: Accepted password for john from 10.0.0.58 port 48142 ssh2
+Oct 22 17:30:53 web01 kernel: [ 2952.123456] audit: type=1400 audit(2952.001:77): apparmor="ALLOWED"
+Oct 22 17:30:54 web01 sshd[1507]: Accepted password for maria from 10.0.0.49 port 53530 ssh2
+Oct 22 17:31:22 web01 sshd[1457]: Accepted password for ravi from 10.0.0.30 port 49155 ssh2
+Oct 22 17:32:01 web01 sshd[4000]: Accepted password for maria from 10.0.0.54 port 59941 ssh2
+Oct 22 17:33:40 web01 sshd[5440]: Accepted password for john from 10.0.0.32 port 48141 ssh2
+Oct 22 17:35:12 web01 sshd[5025]: Accepted password for ravi from 10.0.0.45 port 54649 ssh2
+Oct 22 17:35:49 web01 sshd[8130]: Accepted password for john from 10.0.0.39 port 51205 ssh2
+Oct 22 17:36:13 web01 sshd[2489]: Accepted password for ravi from 10.0.0.57 port 58826 ssh2
+Oct 22 17:36:17 web01 sshd[9707]: pam_unix(sshd:session): session closed for user john
+Oct 22 17:37:07 web01 sshd[7512]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 17:38:48 web01 sshd[1555]: Accepted password for ravi from 10.0.0.54 port 51419 ssh2
+Oct 22 17:40:27 web01 sshd[9282]: Accepted password for ravi from 10.0.0.52 port 44564 ssh2
+Oct 22 17:40:27 web01 sshd[2837]: Accepted password for ravi from 10.0.0.54 port 43258 ssh2
+Oct 22 17:40:54 web01 sshd[7086]: Accepted password for maria from 10.0.0.53 port 48675 ssh2
+Oct 22 17:41:41 web01 sshd[3861]: Accepted password for maria from 10.0.0.56 port 56665 ssh2
+Oct 22 17:41:56 web01 CRON[6290]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 17:42:12 web01 sshd[4268]: Accepted password for john from 10.0.0.43 port 56982 ssh2
+Oct 22 17:42:20 web01 sshd[1015]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 17:43:06 web01 sshd[8492]: Accepted password for ravi from 10.0.0.52 port 42785 ssh2
+Oct 22 17:45:15 web01 sshd[5290]: Accepted password for john from 10.0.0.35 port 41650 ssh2
+Oct 22 17:45:16 web01 kernel: [ 4027.123456] audit: type=1400 audit(4027.001:77): apparmor="ALLOWED"
+Oct 22 17:45:25 web01 kernel: [ 1990.123456] audit: type=1400 audit(1990.001:77): apparmor="ALLOWED"
+Oct 22 17:48:32 web01 sshd[1263]: Accepted password for ravi from 10.0.0.56 port 59138 ssh2
+Oct 22 17:49:02 web01 sshd[3058]: Accepted password for john from 10.0.0.55 port 47621 ssh2
+Oct 22 17:49:19 web01 sshd[8162]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 17:49:32 web01 sshd[4654]: Accepted password for maria from 10.0.0.50 port 46394 ssh2
+Oct 22 17:53:22 web01 sshd[1245]: Accepted password for ravi from 10.0.0.48 port 40376 ssh2
+Oct 22 17:54:48 web01 sshd[7381]: Accepted password for john from 10.0.0.51 port 50686 ssh2
+Oct 22 17:57:42 web01 sshd[7288]: Accepted password for john from 10.0.0.58 port 43509 ssh2
+Oct 22 18:04:22 web01 systemd[1]: Started Session 8370 of user john.
+Oct 22 18:08:26 web01 CRON[3384]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:08:44 web01 CRON[2560]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:09:26 web01 kernel: [ 2819.123456] audit: type=1400 audit(2819.001:77): apparmor="ALLOWED"
+Oct 22 18:10:51 web01 sshd[9130]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 18:11:19 web01 sshd[6791]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 18:12:30 web01 CRON[9891]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:14:05 web01 kernel: [ 6306.123456] audit: type=1400 audit(6306.001:77): apparmor="ALLOWED"
+Oct 22 18:14:09 web01 CRON[9663]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:14:41 web01 CRON[9298]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:14:55 web01 systemd[1]: Started Session 3412 of user john.
+Oct 22 18:16:03 web01 sshd[3923]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 18:19:12 web01 CRON[2076]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:23:34 web01 systemd[1]: Started Session 7621 of user john.
+Oct 22 18:27:44 web01 CRON[1326]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:27:56 web01 systemd[1]: Started Session 7171 of user john.
+Oct 22 18:30:49 web01 CRON[3241]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:31:45 web01 sshd[5173]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 18:32:48 web01 kernel: [ 2802.123456] audit: type=1400 audit(2802.001:77): apparmor="ALLOWED"
+Oct 22 18:33:02 web01 CRON[7898]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:33:57 web01 kernel: [ 9550.123456] audit: type=1400 audit(9550.001:77): apparmor="ALLOWED"
+Oct 22 18:36:13 web01 kernel: [ 5584.123456] audit: type=1400 audit(5584.001:77): apparmor="ALLOWED"
+Oct 22 18:36:26 web01 kernel: [ 8876.123456] audit: type=1400 audit(8876.001:77): apparmor="ALLOWED"
+Oct 22 18:38:06 web01 CRON[6640]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:41:37 web01 CRON[9155]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:44:58 web01 sshd[8314]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 18:46:28 web01 sshd[3727]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 18:49:19 web01 systemd[1]: Started Session 2086 of user john.
+Oct 22 18:51:40 web01 sshd[7606]: pam_unix(sshd:session): session closed for user john
+Oct 22 18:51:58 web01 kernel: [ 7563.123456] audit: type=1400 audit(7563.001:77): apparmor="ALLOWED"
+Oct 22 18:52:00 web01 CRON[9141]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:53:18 web01 kernel: [ 3749.123456] audit: type=1400 audit(3749.001:77): apparmor="ALLOWED"
+Oct 22 18:53:22 web01 CRON[7139]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 18:56:07 web01 CRON[4565]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 19:02:40 web01 systemd[1]: Started Session 3353 of user john.
+Oct 22 19:07:09 web01 systemd[1]: Started Session 9493 of user john.
+Oct 22 19:08:07 web01 CRON[9900]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 19:10:27 web01 systemd[1]: Started Session 5965 of user john.
+Oct 22 19:11:10 web01 CRON[6110]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 19:12:54 web01 sshd[7100]: pam_unix(sshd:session): session closed for user john
+Oct 22 19:23:33 web01 kernel: [ 7244.123456] audit: type=1400 audit(7244.001:77): apparmor="ALLOWED"
+Oct 22 19:23:47 web01 systemd[1]: Started Session 3907 of user john.
+Oct 22 19:24:01 web01 CRON[4605]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 19:25:16 web01 sshd[1222]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 19:29:53 web01 sshd[4380]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 19:32:13 web01 systemd[1]: Started Session 3011 of user john.
+Oct 22 19:32:59 web01 kernel: [ 7176.123456] audit: type=1400 audit(7176.001:77): apparmor="ALLOWED"
+Oct 22 19:39:54 web01 kernel: [ 9483.123456] audit: type=1400 audit(9483.001:77): apparmor="ALLOWED"
+Oct 22 19:40:04 web01 systemd[1]: Started Session 1824 of user john.
+Oct 22 19:42:43 web01 kernel: [ 2179.123456] audit: type=1400 audit(2179.001:77): apparmor="ALLOWED"
+Oct 22 19:46:00 web01 systemd[1]: Started Session 6056 of user john.
+Oct 22 19:48:16 web01 kernel: [ 8754.123456] audit: type=1400 audit(8754.001:77): apparmor="ALLOWED"
+Oct 22 19:53:15 web01 kernel: [ 4347.123456] audit: type=1400 audit(4347.001:77): apparmor="ALLOWED"
+Oct 22 19:55:12 web01 sshd[2879]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 19:55:22 web01 sshd[2016]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 19:55:23 web01 sshd[3289]: pam_unix(sshd:session): session closed for user john
+Oct 22 19:57:37 web01 kernel: [ 9685.123456] audit: type=1400 audit(9685.001:77): apparmor="ALLOWED"
+Oct 22 20:00:27 web01 CRON[1152]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 20:04:28 web01 kernel: [ 6284.123456] audit: type=1400 audit(6284.001:77): apparmor="ALLOWED"
+Oct 22 20:06:30 web01 kernel: [ 7089.123456] audit: type=1400 audit(7089.001:77): apparmor="ALLOWED"
+Oct 22 20:14:25 web01 CRON[1457]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 20:15:05 web01 systemd[1]: Started Session 1453 of user john.
+Oct 22 20:18:14 web01 sshd[9941]: pam_unix(sshd:session): session closed for user john
+Oct 22 20:19:08 web01 systemd[1]: Started Session 8969 of user john.
+Oct 22 20:20:00 web01 sshd[9184]: pam_unix(sshd:session): session closed for user john
+Oct 22 20:22:44 web01 kernel: [ 3185.123456] audit: type=1400 audit(3185.001:77): apparmor="ALLOWED"
+Oct 22 20:24:12 web01 sshd[7009]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 20:29:34 web01 kernel: [ 9991.123456] audit: type=1400 audit(9991.001:77): apparmor="ALLOWED"
+Oct 22 20:31:25 web01 sshd[6534]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 20:39:59 web01 sshd[5119]: pam_unix(sshd:session): session closed for user john
+Oct 22 20:40:11 web01 sshd[4729]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 20:43:52 web01 sshd[2305]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 20:46:32 web01 CRON[8536]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 20:48:15 web01 kernel: [ 9917.123456] audit: type=1400 audit(9917.001:77): apparmor="ALLOWED"
+Oct 22 20:50:47 web01 sshd[6819]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 20:51:26 web01 sshd[7319]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 20:51:34 web01 sshd[4657]: pam_unix(sshd:session): session closed for user john
+Oct 22 20:55:09 web01 sshd[2334]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 20:55:31 web01 CRON[1253]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 20:55:53 web01 sshd[5970]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 20:57:50 web01 sshd[4459]: pam_unix(sshd:session): session closed for user john
+Oct 22 20:58:25 web01 sshd[6745]: pam_unix(sshd:session): session closed for user john
+Oct 22 21:01:12 web01 systemd[1]: Started Session 9156 of user john.
+Oct 22 21:04:19 web01 kernel: [ 6941.123456] audit: type=1400 audit(6941.001:77): apparmor="ALLOWED"
+Oct 22 21:07:35 web01 sshd[8335]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 21:08:45 web01 kernel: [ 8214.123456] audit: type=1400 audit(8214.001:77): apparmor="ALLOWED"
+Oct 22 21:16:45 web01 sshd[4719]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 21:17:15 web01 systemd[1]: Started Session 7014 of user john.
+Oct 22 21:18:35 web01 kernel: [ 7348.123456] audit: type=1400 audit(7348.001:77): apparmor="ALLOWED"
+Oct 22 21:24:08 web01 kernel: [ 7816.123456] audit: type=1400 audit(7816.001:77): apparmor="ALLOWED"
+Oct 22 21:25:34 web01 systemd[1]: Started Session 4139 of user john.
+Oct 22 21:27:09 web01 CRON[3185]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 21:29:11 web01 sshd[1708]: pam_unix(sshd:session): session closed for user john
+Oct 22 21:29:25 web01 sshd[7489]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 21:30:15 web01 sshd[4960]: pam_unix(sshd:session): session closed for user john
+Oct 22 21:32:05 web01 sshd[5430]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 21:36:29 web01 sshd[7498]: pam_unix(sshd:session): session closed for user john
+Oct 22 21:38:36 web01 kernel: [ 4768.123456] audit: type=1400 audit(4768.001:77): apparmor="ALLOWED"
+Oct 22 21:38:57 web01 sshd[5993]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 21:39:17 web01 sshd[9884]: pam_unix(sshd:session): session closed for user john
+Oct 22 21:40:00 web01 kernel: [ 2786.123456] audit: type=1400 audit(2786.001:77): apparmor="ALLOWED"
+Oct 22 21:40:24 web01 sshd[6902]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 21:41:08 web01 kernel: [ 6626.123456] audit: type=1400 audit(6626.001:77): apparmor="ALLOWED"
+Oct 22 21:42:07 web01 CRON[4575]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 21:45:36 web01 systemd[1]: Started Session 6091 of user john.
+Oct 22 21:47:59 web01 systemd[1]: Started Session 7828 of user john.
+Oct 22 21:57:00 web01 sshd[4196]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 21:59:13 web01 sshd[9590]: pam_unix(sshd:session): session closed for user john
+Oct 22 21:59:22 web01 systemd[1]: Started Session 7916 of user john.
+Oct 22 22:02:00 web01 CRON[1241]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 22:04:25 web01 sshd[5364]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 22:05:12 web01 sshd[3439]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 22:09:37 web01 sshd[4944]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 22:13:33 web01 CRON[8629]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 22:18:23 web01 sshd[6880]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 22:21:42 web01 kernel: [ 8888.123456] audit: type=1400 audit(8888.001:77): apparmor="ALLOWED"
+Oct 22 22:26:00 web01 CRON[6025]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 22:26:38 web01 sshd[9611]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 22:38:13 web01 sshd[5914]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 22:43:02 web01 sshd[1655]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 22:44:35 web01 CRON[5988]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 22:46:33 web01 sshd[1907]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 22:47:14 web01 CRON[3806]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 22:48:51 web01 kernel: [ 8275.123456] audit: type=1400 audit(8275.001:77): apparmor="ALLOWED"
+Oct 22 22:53:27 web01 sshd[8759]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 22:56:28 web01 sshd[9817]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 23:03:08 web01 sshd[1796]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 23:05:47 web01 sshd[5704]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 23:08:00 web01 systemd[1]: Started Session 5434 of user john.
+Oct 22 23:10:19 web01 sshd[2314]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 23:11:27 web01 kernel: [ 7576.123456] audit: type=1400 audit(7576.001:77): apparmor="ALLOWED"
+Oct 22 23:12:25 web01 sshd[1664]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 23:18:09 web01 sshd[1262]: pam_unix(sshd:session): session closed for user john
+Oct 22 23:20:00 web01 sshd[2108]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 23:22:33 web01 sshd[8808]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 23:22:43 web01 CRON[9419]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 23:32:43 web01 systemd[1]: Started Session 3477 of user john.
+Oct 22 23:32:58 web01 sshd[2314]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 23:33:22 web01 sshd[9011]: pam_unix(sshd:session): session closed for user john
+Oct 22 23:35:29 web01 CRON[2850]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 23:36:15 web01 sshd[4070]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 23:36:16 web01 CRON[9009]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 22 23:36:35 web01 sshd[6578]: pam_unix(sshd:session): session closed for user john
+Oct 22 23:39:16 web01 sshd[8824]: pam_unix(sshd:session): session closed for user john
+Oct 22 23:42:46 web01 systemd[1]: Started Session 6889 of user john.
+Oct 22 23:44:53 web01 sshd[8418]: pam_unix(sshd:session): session closed for user john
+Oct 22 23:48:05 web01 kernel: [ 9160.123456] audit: type=1400 audit(9160.001:77): apparmor="ALLOWED"
+Oct 22 23:48:06 web01 sshd[4689]: Received disconnect from 10.0.0.31 port 51200:11: disconnected by user
+Oct 22 23:49:48 web01 sshd[1470]: Accepted publickey for john from 10.0.0.31 port 51200 ssh2: RSA SHA256:abc123
+Oct 22 23:52:05 web01 systemd[1]: Started Session 6942 of user john.
+Oct 22 23:53:21 web01 sshd[1190]: pam_unix(sshd:session): session closed for user john
+Oct 22 23:54:58 web01 systemd[1]: Started Session 9658 of user john.
+Oct 22 23:55:22 web01 systemd[1]: Started Session 7012 of user john.
+Oct 22 23:55:59 web01 CRON[8938]: pam_unix(cron:session): session opened for user root by (uid=0)
